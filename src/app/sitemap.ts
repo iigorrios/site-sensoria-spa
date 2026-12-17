@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Árvore de links (standalone, fora da i18n).
   entries.push({
-    url: `${base}/links`,
+    url: `${base}/bio`,
     lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.5,

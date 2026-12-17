@@ -60,7 +60,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of natural teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Facial massage with nourishing cream', 'Craniofacial massage', 'Body massage with aromatic poultices', 'Body exfoliation with Amazonian clays and oils'],
       es: ['Bata de algodón premium', 'Menú de tés naturales y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Masaje facial con crema nutritiva', 'Masaje craneofacial', 'Masaje corporal con pindas aromáticas', 'Exfoliación corporal con arcillas y aceites amazónicos'],
     },
-    prices: [{ duration: '120 min', individual: 348, double: 678 }],
+    prices: [{ duration: '100 min', individual: 320, double: 640 }],
   },
   {
     slug: 'pedra-da-gavea',
@@ -82,7 +82,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Facial massage with therapeutic tools', 'Body massage with volcanic stones', 'Natural body exfoliation', 'Sensória Spa gastronomic menu'],
       es: ['Bata de algodón premium', 'Menú de tés y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Masaje facial con pantalas', 'Masaje corporal con piedras volcánicas', 'Exfoliación corporal natural', 'Menú Gastronómico Sensória Spa'],
     },
-    prices: [{ duration: '120 min', individual: 428, double: 788 }],
+    prices: [{ duration: '120 min', individual: 380, double: 680 }],
   },
   {
     slug: 'arpoador',
@@ -95,16 +95,16 @@ export const jornadas: Experience[] = [
       es: 'Acogida, conexión y ligereza junto a quien importa.',
     },
     description: {
-      pt: 'Tem um momento no fim do dia no Arpoador em que o sol parece parar. Esta jornada foi criada para ser esse momento — para você, ou para vocês dois. Começa pelos pés, com a esfoliação e a hidratação do Spa dos Pés, e segue com as velas artesanais Sensória, que se transformam em óleo morno em movimentos contínuos e sem pressa. Noventa minutos em que o mundo lá fora pode esperar.',
-      en: 'There is a moment at the end of the day in Arpoador when the sun seems to stop. This journey was created to be that moment — for you, or for the two of you. It begins at the feet, with the exfoliation and hydration of the Foot Spa, and continues with the artisanal Sensória candles that melt into warm oil in continuous, unhurried movements. Ninety minutes in which the world outside can wait.',
-      es: 'Hay un momento al final del día en Arpoador en que el sol parece detenerse. Esta jornada fue creada para ser ese momento — para ti, o para los dos. Comienza por los pies, con la exfoliación y la hidratación del Spa de Pies, y sigue con las velas artesanales Sensória, que se transforman en aceite tibio en movimientos continuos y sin prisa. Noventa minutos en que el mundo afuera puede esperar.',
+      pt: 'Tem um momento no fim do dia no Arpoador em que o sol parece parar. Esta jornada foi criada para ser esse momento — para você, ou para vocês dois. Começa pelos pés, com a esfoliação e a hidratação do Spa dos Pés, e segue com as velas artesanais Sensória, que se transformam em óleo morno em movimentos contínuos e sem pressa. Oitenta minutos em que o mundo lá fora pode esperar.',
+      en: 'There is a moment at the end of the day in Arpoador when the sun seems to stop. This journey was created to be that moment — for you, or for the two of you. It begins at the feet, with the exfoliation and hydration of the Foot Spa, and continues with the artisanal Sensória candles that melt into warm oil in continuous, unhurried movements. Eighty minutes in which the world outside can wait.',
+      es: 'Hay un momento al final del día en Arpoador en que el sol parece detenerse. Esta jornada fue creada para ser ese momento — para ti, o para los dos. Comienza por los pies, con la exfoliación y la hidratación del Spa de Pies, y sigue con las velas artesanales Sensória, que se transforman en aceite tibio en movimientos continuos y sin prisa. Ochenta minutos en que el mundo afuera puede esperar.',
     },
     includes: {
       pt: ['Roupão em algodão premium', 'Menu de chás e café especial', 'Ambiente aromatizado e sonorizado', 'Grounding Ritual', 'Spa dos pés com esfoliação e hidratação', 'Massagem corporal com velas artesanais'],
       en: ['Premium cotton robe', 'Menu of teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Foot spa with exfoliation and hydration', 'Body massage with artisanal candles'],
       es: ['Bata de algodón premium', 'Menú de tés y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Spa de pies con exfoliación e hidratación', 'Masaje corporal con velas artesanales'],
     },
-    prices: [{ duration: '90 min', individual: 298, double: 598 }],
+    prices: [{ duration: '80 min', individual: 290, double: 560 }],
   },
   {
     slug: 'pao-de-acucar',
@@ -126,7 +126,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffees', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Craniofacial massage', 'Facial massage with tools', 'Body sculpting massage with tools'],
       es: ['Bata de algodón premium', 'Menú de tés y cafés especiales', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Masaje craneofacial', 'Masaje facial con pantalas', 'Masaje modelador corporal con pantalas'],
     },
-    prices: [{ duration: '90 min', individual: 290, double: 580 }],
+    prices: [{ duration: '80 min', individual: 290, double: 580 }],
   },
   {
     slug: 'parque-lage',
@@ -148,7 +148,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Foot reflexology', 'Relaxing body massage with exclusive synergy', 'Tasting with award-winning sparkling wine and nuts'],
       es: ['Bata de algodón premium', 'Menú de tés y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Reflexología en los pies', 'Masaje corporal relajante con sinergia exclusiva', 'Degustación con espumante premiado y mix de nueces'],
     },
-    prices: [{ duration: '105 min', individual: 398, double: 798 }],
+    prices: [{ duration: '105 min', individual: 340, double: 660 }],
   },
   {
     slug: 'prainha',
@@ -170,7 +170,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Natural body exfoliation', 'Invigorating immersion bath', 'Ultra-relaxing massage', 'Petit menu with award-winning sparkling wine'],
       es: ['Bata de algodón premium', 'Menú de tés y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Exfoliación corporal natural', 'Baño de inmersión revitalizante', 'Masaje ultra relajante', 'Menú petit con espumante premiado'],
     },
-    prices: [{ duration: '120 min', individual: 498, double: 988 }],
+    prices: [{ duration: '120 min', individual: 480, double: 880 }],
   },
   {
     slug: 'corcovado',
@@ -192,7 +192,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffee', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Body and facial exfoliation', 'Craniofacial massage', 'Ultra-hydrating foot spa', 'Restorative hand spa', 'Mix of 3 selected massages', 'Immersion bath with natural actives', 'Petit menu with award-winning sparkling wine'],
       es: ['Bata de algodón premium', 'Menú de tés y café especial', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Exfoliación corporal y facial', 'Masaje craneofacial', 'Spa de Pies ultra hidratante', 'Spa de Manos restaurador', 'Mix de 3 masajes seleccionados', 'Baño de inmersión con activos naturales', 'Menú petit con espumante premiado'],
     },
-    prices: [{ duration: '4h', individual: 898, double: 1580 }],
+    prices: [{ duration: '4h', individual: 880, double: 1680 }],
   },
   {
     slug: 'floresta-da-tijuca',
@@ -214,7 +214,7 @@ export const jornadas: Experience[] = [
       en: ['Premium cotton robe', 'Menu of teas and specialty coffees', 'Aromatized and sound-designed space', 'Grounding Ritual', 'Foot reflexology and exfoliation', 'Thermolipo with detox green clay', 'Natural body exfoliation', 'Detox body massage', 'Detox juice'],
       es: ['Bata de algodón premium', 'Menú de tés y cafés especiales', 'Ambiente aromatizado y sonorizado', 'Grounding Ritual', 'Reflexología y exfoliación en los pies', 'Termolipo con arcilla verde detox', 'Exfoliación natural corporal', 'Masaje corporal detox', 'Jugo detox'],
     },
-    prices: [{ duration: '120 min', individual: 398, double: 698 }],
+    prices: [{ duration: '110 min', individual: 380, double: 680 }],
   },
   {
     slug: 'arco-iris',
@@ -237,8 +237,8 @@ export const jornadas: Experience[] = [
       es: ['Para los pequeños: ambiente lúdico, bata fantástica, Grounding Ritual, masaje con piedras, mascarilla de arcilla mágica, mini chocolates y jugo', 'Para los responsables: bata premium, Grounding Ritual, mascarilla facial de arcilla, masaje relajante, mimo Sensória'],
     },
     prices: [
-      { duration: '60 min', value: 398, label: { pt: 'Dupla s/ banho', en: 'Couple without bath', es: 'Pareja sin baño' } },
-      { duration: '90 min', value: 498, label: { pt: 'Dupla c/ banho', en: 'Couple with bath', es: 'Pareja con baño' } },
+      { duration: '60 min', value: 380, label: { pt: 'Dupla s/ banho', en: 'Couple without bath', es: 'Pareja sin baño' } },
+      { duration: '90 min', value: 480, label: { pt: 'Dupla c/ banho', en: 'Couple with bath', es: 'Pareja con baño' } },
     ],
   },
   {
@@ -262,9 +262,9 @@ export const jornadas: Experience[] = [
       es: ['Bata de algodón premium', 'Grounding Ritual', 'Masaje craneofacial', 'Reflexología podal', 'Masaje relajante con drenaje', 'Brunch exclusivo con tés y café especial', 'Mimo exclusivo Sensória'],
     },
     prices: [
-      { duration: '90 min', value: 498, label: { pt: 'Individual', en: 'Individual', es: 'Individual' } },
+      { duration: '90 min', value: 598, label: { pt: 'Individual', en: 'Individual', es: 'Individual' } },
       { duration: '90 min', value: 798, label: { pt: 'Dupla (sala individual)', en: 'Couple (single room)', es: 'Pareja (sala individual)' } },
-      { duration: '120 min', value: 868, label: { pt: 'Dupla (sala dupla)', en: 'Couple (double room)', es: 'Pareja (sala doble)' } },
+      { duration: '120 min', value: 960, label: { pt: 'Dupla (sala dupla)', en: 'Couple (double room)', es: 'Pareja (sala doble)' } },
     ],
   },
 ];
@@ -274,19 +274,22 @@ export const jornadas: Experience[] = [
 /* ------------------------------------------------------------------ */
 
 const PRICES_STD: PriceTier[] = [
-  { duration: '30 min', individual: 130 },
-  { duration: '50 min', individual: 210 },
-  { duration: '90 min', individual: 315 },
+  { duration: '30 min', individual: 140 },
+  { duration: '50 min', individual: 238 },
+  { duration: '60 min', individual: 280 },
+  { duration: '90 min', individual: 420 },
 ];
 /** Massagens relaxantes/terapêuticas (Brisa, Flow, Trama, Sopro Restaurador). */
 const PRICES_RELAX: PriceTier[] = [
   { duration: '30 min', individual: 140 },
   { duration: '50 min', individual: 238 },
+  { duration: '60 min', individual: 280 },
   { duration: '90 min', individual: 420 },
 ];
 /** Detox/premium (Lumina, Pureza, Sal e Ervas). */
 const PRICES_PREMIUM: PriceTier[] = [
   { duration: '50 min', individual: 298 },
+  { duration: '60 min', individual: 340 },
   { duration: '90 min', individual: 480 },
 ];
 
@@ -345,6 +348,7 @@ export const terapias: Experience[] = [
     },
     prices: [
       { duration: '50 min', individual: 238 },
+      { duration: '60 min', individual: 280 },
       { duration: '90 min', individual: 420 },
     ],
   },
@@ -491,10 +495,10 @@ export const terapias: Experience[] = [
       es: ['Alivio del estrés y ansiedad', 'Mejora de la postura', 'Disminución de dolores musculares', 'Revitalización de las energías', 'Relajamiento profundo'],
     },
     prices: [
-      { duration: '15 min', individual: 74 },
-      { duration: '20 min', individual: 85 },
-      { duration: '30 min', individual: 130 },
-      { duration: '50 min', individual: 210 },
+      { duration: '15 min', individual: 84 },
+      { duration: '20 min', individual: 95 },
+      { duration: '30 min', individual: 140 },
+      { duration: '50 min', individual: 238 },
     ],
   },
   {

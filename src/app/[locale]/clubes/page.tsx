@@ -106,9 +106,9 @@ export default async function ClubesPage({
             align="center"
             className="mx-auto"
           />
-          <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {clubs.map((club, i) => (
-              <Reveal key={club.slug} index={i % 4}>
+              <Reveal key={club.slug} index={i % 3}>
                 <div
                   className={cn(
                     'flex h-full flex-col rounded-3xl border bg-sensoria-white p-7',
@@ -150,6 +150,10 @@ export default async function ClubesPage({
                     <p className="flex items-start gap-2.5 text-sm leading-relaxed text-sensoria-graphite/80">
                       <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />
                       {t('installments', { plan: club.installments })}
+                    </p>
+                    <p className="flex items-start gap-2.5 text-sm leading-relaxed text-sensoria-graphite/80">
+                      <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />
+                      {t('validity', { months: club.validityMonths })}
                     </p>
                   </div>
 

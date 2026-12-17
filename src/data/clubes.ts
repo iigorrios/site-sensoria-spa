@@ -1,7 +1,7 @@
 import type { LocalizedText } from './experiences';
 
 export interface Club {
-  slug: 'clube-30' | 'clube-45' | 'clube-50' | 'clube-60';
+  slug: 'clube-30' | 'clube-50' | 'clube-60';
   name: string;
   /** Duração da sessão, em minutos. */
   minutes: number;
@@ -16,6 +16,8 @@ export interface Club {
   price: number;
   /** Valor por sessão. */
   perSession: number;
+  /** Validade do plano na Belle, em meses. */
+  validityMonths: number;
   /** Opções de parcelamento (texto). */
   installments: string;
   /** Bônus exclusivo no PIX. */
@@ -39,6 +41,7 @@ export const clubs: Club[] = [
     totalSessions: 7,
     price: 700,
     perSession: 100,
+    validityMonths: 2,
     installments: '2x R$ 350 ou 3x R$ 298',
     pixBonus: {
       pt: '+ 02 experiências Aura 10 min',
@@ -46,28 +49,6 @@ export const clubs: Club[] = [
       es: '+ 02 experiencias Aura 10 min',
     },
     accent: '#C9A227',
-  },
-  {
-    slug: 'clube-45',
-    name: 'Clube 45',
-    minutes: 45,
-    tagline: {
-      pt: 'Cuidamos da sua saúde',
-      en: 'We care for your health',
-      es: 'Cuidamos de tu salud',
-    },
-    investSessions: 6,
-    bonusSessions: 2,
-    totalSessions: 8,
-    price: 1260,
-    perSession: 157.5,
-    installments: 'em até 5x',
-    pixBonus: {
-      pt: '+ 45 min de cortesia',
-      en: '+ 45 complimentary min',
-      es: '+ 45 min de cortesía',
-    },
-    accent: '#A6705A',
   },
   {
     slug: 'clube-50',
@@ -82,8 +63,9 @@ export const clubs: Club[] = [
     bonusSessions: 3,
     totalSessions: 10,
     price: 1666,
-    perSession: 166,
-    installments: '3x R$ 555 ou 7x R$ 266',
+    perSession: 166.6,
+    validityMonths: 4,
+    installments: '3x R$ 555 ou 7x R$ 266 (total R$ 1.862)',
     pixBonus: {
       pt: '+ 01 sessão de 45 min',
       en: '+ 01 45-min session',
@@ -102,10 +84,11 @@ export const clubs: Club[] = [
       es: 'El cuidado que transforma',
     },
     investSessions: 11,
-    bonusSessions: 9,
-    totalSessions: 20,
+    bonusSessions: 5,
+    totalSessions: 16,
     price: 3080,
-    perSession: 154,
+    perSession: 192.5,
+    validityMonths: 5,
     installments: '10x R$ 340 ou 5x R$ 616',
     pixBonus: {
       pt: '+ 02 sessões de 60 min',

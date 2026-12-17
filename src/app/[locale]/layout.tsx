@@ -38,7 +38,10 @@ export async function generateMetadata({
     },
     description: t('homeDescription'),
     icons: {
-      icon: [{ url: '/images/logo/simbolo.png', type: 'image/png' }],
+      icon: [
+        { url: '/favicon.ico', sizes: 'any' },
+        { url: '/favicon.png', type: 'image/png' },
+      ],
       apple: '/images/logo/simbolo.png',
     },
     openGraph: {

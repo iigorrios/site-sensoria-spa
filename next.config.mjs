@@ -8,6 +8,10 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    // /links era a árvore de links antiga; /bio substitui o Linktree.
+    return [{ source: '/links', destination: '/bio', permanent: true }];
+  },
 };
 
 export default withNextIntl(nextConfig);

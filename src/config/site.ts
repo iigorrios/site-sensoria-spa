@@ -7,8 +7,8 @@ export const siteConfig = {
   // URL de produção (usada em SEO / sitemap). TODO: ajustar ao domínio final.
   url: 'https://www.sensoriaspa.com.br',
 
-  // WhatsApp central (formato internacional, só dígitos).
-  whatsapp: '5521971476446',
+  // WhatsApp central = número da SensorIA (atendimento por IA). Formato internacional, só dígitos.
+  whatsapp: '552131960619',
 
   email: 'contato@sensoriaspa.com.br', // TODO: confirmar e-mail oficial
   instagram: 'https://www.instagram.com/sensoriaspa/',
