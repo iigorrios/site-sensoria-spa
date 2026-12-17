@@ -8,7 +8,7 @@ import LeadDialog from '@/components/LeadDialog';
 import AddonsSection from '@/components/AddonsSection';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import LeafIcon from '@/components/ui/LeafIcon';
-import SkylineBg from '@/components/ui/SkylineBg';
+import SkylineBg, { SKYLINE_SECTION_PADDING } from '@/components/ui/SkylineBg';
 import GroundingText from '@/components/GroundingRitualTerm';
 import type { Experience } from '@/data/experiences';
 
@@ -170,7 +170,7 @@ export default async function LandingPage({
       </section>
 
       {/* CTA WhatsApp */}
-      <section className="relative overflow-hidden bg-sensoria-cream py-24 md:py-32">
+      <section className={`relative overflow-hidden bg-sensoria-cream ${SKYLINE_SECTION_PADDING}`}>
         <SkylineBg />
         <div className="container-editorial relative z-10 flex flex-col items-center text-center">
           <LeafIcon tone="green" className="mb-6 w-28 text-sensoria-green" />

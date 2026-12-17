@@ -38,9 +38,20 @@ const config: Config = {
           '0%': { opacity: '0', transform: 'translateY(24px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
+        shimmer: {
+          '0%': { transform: 'translateX(-120%) skewX(-20deg)' },
+          '60%, 100%': { transform: 'translateX(260%) skewX(-20deg)' },
+        },
+        'glow-pulse': {
+          '0%, 100%': { opacity: '0.55', transform: 'scale(1)' },
+          '50%': { opacity: '0.9', transform: 'scale(1.06)' },
+        },
       },
       animation: {
         'fade-up': 'fade-up 0.8s cubic-bezier(0.22,1,0.36,1) both',
+        shimmer: 'shimmer 3.6s ease-in-out infinite',
+        'spin-slow': 'spin 9s linear infinite',
+        'glow-pulse': 'glow-pulse 6s ease-in-out infinite',
       },
     },
   },

@@ -5,7 +5,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 import Reveal from '@/components/motion/Reveal';
 import LeadDialog from '@/components/LeadDialog';
 import LeafIcon from '@/components/ui/LeafIcon';
-import SkylineBg from '@/components/ui/SkylineBg';
+import SkylineBg, { SKYLINE_SECTION_PADDING } from '@/components/ui/SkylineBg';
 import { cn, formatBRL } from '@/lib/utils';
 import { alternatesFor } from '@/lib/seo';
 import { clubs, giftback } from '@/data/clubes';
@@ -106,9 +106,9 @@ export default async function ClubesPage({
             align="center"
             className="mx-auto"
           />
-          <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {clubs.map((club, i) => (
-              <Reveal key={club.slug} index={i % 4}>
+              <Reveal key={club.slug} index={i % 3}>
                 <div
                   className={cn(
                     'flex h-full flex-col rounded-3xl border bg-sensoria-white p-7',
@@ -151,6 +151,10 @@ export default async function ClubesPage({
                       <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />
                       {t('installments', { plan: club.installments })}
                     </p>
+                    <p className="flex items-start gap-2.5 text-sm leading-relaxed text-sensoria-graphite/80">
+                      <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />
+                      {t('validity', { months: club.validityMonths })}
+                    </p>
                   </div>
 
                   <div className="mt-6 rounded-xl bg-sensoria-cream/50 px-4 py-3 text-center">
@@ -177,7 +181,7 @@ export default async function ClubesPage({
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden bg-sensoria-cream py-24 md:py-32">
+      <section className={`relative overflow-hidden bg-sensoria-cream ${SKYLINE_SECTION_PADDING}`}>
         <SkylineBg />
         <div className="container-editorial relative z-10 flex flex-col items-center text-center">
           <LeafIcon tone="green" className="mb-6 w-28 text-sensoria-green" />

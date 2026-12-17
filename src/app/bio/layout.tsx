@@ -5,16 +5,19 @@ import '../globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: `Links · ${siteConfig.name}`,
-  description: `${siteConfig.name} — ${siteConfig.tagline}. Agende sua experiência, conheça nossas Terapias e Jornadas Sensoriais.`,
+  title: `${siteConfig.name} · Links`,
+  description: `${siteConfig.name} — ${siteConfig.tagline}. Agende sua experiência, conheça nossas Terapias, Jornadas Sensoriais, Clubes e unidades.`,
   robots: { index: true, follow: true },
   icons: {
-    icon: [{ url: '/images/logo/simbolo.png', type: 'image/png' }],
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.png', type: 'image/png' },
+    ],
     apple: '/images/logo/simbolo.png',
   },
 };
 
-export default function LinksLayout({ children }: { children: React.ReactNode }) {
+export default function BioLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt" className={`${inter.variable} ${cormorant.variable}`}>
       <body className="antialiased">{children}</body>

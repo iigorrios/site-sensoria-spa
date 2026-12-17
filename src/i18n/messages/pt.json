@@ -252,7 +252,7 @@
       "0": { "q": "Como faço para agendar?", "a": "O agendamento é feito pelo WhatsApp ou pelo formulário de contato deste site. Escolha a experiência e a unidade desejada, e a nossa equipe confirma o melhor horário para você." },
       "1": { "q": "O que está incluído em cada experiência?", "a": "Todas as Jornadas e Terapias acompanham degustação de chás naturais e café especial, aromaterapia com óleos essenciais Sensória, musicoterapia, o Grounding Ritual de aterramento, cremes e sinergias naturais, e terapeutas certificadas pelo padrão Sensória." },
       "2": { "q": "Posso vivenciar uma experiência em dupla?", "a": "Sim. A maioria das Jornadas possui valor individual e em dupla, ideais para presentear ou compartilhar o momento com quem você ama." },
-      "3": { "q": "Vocês têm vale-presente?", "a": "Temos o Vale-Presente Sensória: você escolhe a sessão e a gente cuida do resto. É o presente que fica na memória. Solicite pelo WhatsApp." },
+      "3": { "q": "Vocês têm cartão presente?", "a": "Temos o Cartão Presente Sensória: você escolhe a experiência, e ele chega em até 24h com carta e lacre em cera. É o presente que fica na memória. Solicite pelo WhatsApp." },
       "4": { "q": "Os produtos são naturais?", "a": "Sim. Somos totalmente veganos, com formulações naturais, eco-friendly e cruelty-free, desenvolvidas com matérias-primas selecionadas da nossa biodiversidade." },
       "5": { "q": "Em quais unidades vocês atendem?", "a": "Estamos em cinco endereços: Icaraí (Niterói), Ipanema, Leblon, Península (Barra da Tijuca) e Barra – Hotel Venit. Consulte endereços e horários na página de Unidades." },
       "6": { "q": "Qual a política de agendamento e cancelamento?", "a": "Recomendamos agendar com antecedência para garantir horário e unidade. Para remarcações e cancelamentos, fale com a nossa equipe pelo WhatsApp com o máximo de antecedência possível." },
@@ -303,6 +303,7 @@
     "perSession": "por sessão",
     "atSight": "à vista",
     "installments": "Parcele: {plan}",
+    "validity": "Validade: {months} meses",
     "pixBonus": "Bônus exclusivo · PIX",
     "bestValue": "Mais completo",
     "giftbackEyebrow": "Giftback · Cash Back",
@@ -379,6 +380,6 @@
     "jornadasTitle": "Jornadas Sensoriais · Sensória Spa",
     "jornadasDescription": "Spa day / day spa no Rio: rituais sensoriais para presentear, celebrar e viver a dois. Um dia de spa completo no Rio de Janeiro e Niterói.",
     "clubesTitle": "Clubes Sensória · Sensória Spa",
-    "clubesDescription": "Planos de assinatura do Sensória Spa: sessões, vouchers cumulativos, cortesias e descontos. Clubes Gold, Safira, Platinum e Diamond."
+    "clubesDescription": "Clubes Sensória: pacotes de 7 a 16 sessões de 30, 50 ou 60 min com sessões-bônus e vantagens no PIX. Use em qualquer unidade no Rio e em Niterói."
   }
 }

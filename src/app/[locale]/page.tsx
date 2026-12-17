@@ -11,7 +11,7 @@ import GiftCard from '@/components/GiftCard';
 import MagneticButton from '@/components/ui/MagneticButton';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import LeafIcon from '@/components/ui/LeafIcon';
-import SkylineBg from '@/components/ui/SkylineBg';
+import SkylineBg, { SKYLINE_SECTION_PADDING } from '@/components/ui/SkylineBg';
 import { siteConfig } from '@/config/site';
 import { type Locale } from '@/data/experiences';
 import { units } from '@/data/units';
@@ -239,7 +239,7 @@ export default async function HomePage({
       </section>
 
       {/* CTA final */}
-      <section className="relative overflow-hidden bg-sensoria-cream py-24 md:py-32">
+      <section className={`relative overflow-hidden bg-sensoria-cream ${SKYLINE_SECTION_PADDING}`}>
         <SkylineBg />
         <div className="container-editorial relative z-10 flex flex-col items-center text-center">
           <LeafIcon tone="green" className="mb-6 w-28 text-sensoria-green" />
