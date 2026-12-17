@@ -1,4 +1,4 @@
-import { ArrowUpRight, MapPin, MessageCircle, ShoppingBag, Sparkles } from 'lucide-react';
+import { ArrowUpRight, MessageCircle, ShoppingBag, Sparkles } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 import { socialItems } from '@/components/ui/SocialLinks';
 import { whatsappLink } from '@/lib/whatsapp';
@@ -6,6 +6,7 @@ import { formatBRL } from '@/lib/utils';
 import { jornadas, terapias, getStartingPrice } from '@/data/experiences';
 import { clubs } from '@/data/clubes';
 import { units } from '@/data/units';
+import UnitsCarousel from '@/components/bio/UnitsCarousel';
 
 /** Acrescenta UTMs de link-in-bio (Instagram) para a atribuição fluir nos formulários. */
 function withUtm(url: string, content?: string): string {
@@ -109,8 +110,11 @@ export default function BioPage() {
           <div className="relative h-24 w-24">
             <div className="absolute -inset-[3px] rounded-full bg-[conic-gradient(from_0deg,#FFF6C4,#AEBCAF,#5E7360,#FFF6C4)] motion-safe:animate-spin-slow" />
             <div className="absolute inset-0 rounded-full bg-[#2E3B30] p-1">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/logo/simbolo.png" alt="Sensória Spa" className="h-full w-full rounded-full" />
+              {/* O "S" do símbolo é vazado: o fundo branco faz ele aparecer branco, como no favicon. */}
+              <div className="h-full w-full overflow-hidden rounded-full bg-sensoria-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/logo/simbolo.png" alt="Sensória Spa" className="h-full w-full scale-[1.01]" />
+              </div>
             </div>
           </div>
         </div>
@@ -249,31 +253,10 @@ export default function BioPage() {
               Ver todas
             </a>
           </div>
-          <div className="-mx-5 mt-4 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {units.map((u) => (
-              <a
-                key={u.slug}
-                href={u.mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative h-44 w-40 flex-none snap-start overflow-hidden rounded-2xl border border-sensoria-white/10"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={u.image}
-                  alt={`Unidade ${u.name}`}
-                  loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-smooth group-hover:scale-105"
-                />
-                <span className="absolute inset-0 bg-gradient-to-t from-[#1c2620] via-[#1c2620]/30 to-transparent" />
-                <span className="absolute inset-x-3 bottom-3 flex flex-col">
-                  <span className="font-display text-lg leading-tight">{u.name}</span>
-                  <span className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-sensoria-cream/90">
-                    <MapPin className="h-3 w-3" /> Como chegar
-                  </span>
-                </span>
-              </a>
-            ))}
+          <div className="mt-4">
+            <UnitsCarousel
+              units={units.map(({ slug, name, image, mapsUrl }) => ({ slug, name, image, mapsUrl }))}
+            />
           </div>
         </section>
 
