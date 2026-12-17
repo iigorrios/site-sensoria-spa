@@ -5,8 +5,10 @@ import { whatsappLink } from '@/lib/whatsapp';
 
 /** Acrescenta UTMs de link-in-bio (Instagram) para a atribuição fluir nos formulários. */
 function withUtm(url: string): string {
-  const sep = url.includes('?') ? '&' : '?';
-  return `${url}${sep}utm_source=instagram&utm_medium=bio`;
+  // A query precisa vir antes do #hash, senão os UTMs não chegam ao servidor/formulário.
+  const [path, hash] = url.split('#');
+  const sep = path.includes('?') ? '&' : '?';
+  return `${path}${sep}utm_source=instagram&utm_medium=bio${hash ? `#${hash}` : ''}`;
 }
 
 const primaryLinks = [
