@@ -77,7 +77,7 @@ export default async function ClubesPage({
                   {giftback.description[l]}
                 </p>
                 <p className="mt-4 font-display text-xl text-sensoria-green">
-                  {t('giftbackHighlight', { min: giftback.minutes, price: formatBRL(giftback.netPrice) })}
+                  {t('giftbackHighlight', { price: formatBRL(giftback.invest), benefits: formatBRL(giftback.benefits) })}
                 </p>
                 <p className="mt-3 font-sans text-xs uppercase tracking-wide2 text-sensoria-graphite/50">
                   {t('giftbackNote', { days: giftback.validityDays })}
@@ -149,7 +149,10 @@ export default async function ClubesPage({
                     </p>
                     <p className="flex items-start gap-2.5 text-sm leading-relaxed text-sensoria-graphite/80">
                       <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />
-                      {t('installments', { plan: club.installments })}
+                      {t('installments', {
+                        n: club.maxInstallments,
+                        value: formatBRL(Math.round((club.price / club.maxInstallments) * 100) / 100),
+                      })}
                     </p>
                     <p className="flex items-start gap-2.5 text-sm leading-relaxed text-sensoria-graphite/80">
                       <Check className="mt-0.5 h-4 w-4 flex-none text-sensoria-green" />

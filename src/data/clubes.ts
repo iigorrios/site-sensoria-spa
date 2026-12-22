@@ -18,8 +18,8 @@ export interface Club {
   perSession: number;
   /** Validade do plano na Belle, em meses. */
   validityMonths: number;
-  /** Opções de parcelamento (texto). */
-  installments: string;
+  /** Máximo de parcelas sem juros (Asaas: até 5x, parcela mínima de R$ 200). */
+  maxInstallments: number;
   /** Bônus exclusivo no PIX. */
   pixBonus: LocalizedText;
   featured?: boolean;
@@ -41,8 +41,8 @@ export const clubs: Club[] = [
     totalSessions: 7,
     price: 700,
     perSession: 100,
-    validityMonths: 2,
-    installments: '2x R$ 350 ou 3x R$ 298',
+    validityMonths: 3,
+    maxInstallments: 3,
     pixBonus: {
       pt: '+ 02 experiências Aura 10 min',
       en: '+ 02 Aura 10-min experiences',
@@ -64,12 +64,12 @@ export const clubs: Club[] = [
     totalSessions: 10,
     price: 1666,
     perSession: 166.6,
-    validityMonths: 4,
-    installments: '3x R$ 555 ou 7x R$ 266 (total R$ 1.862)',
+    validityMonths: 12,
+    maxInstallments: 5,
     pixBonus: {
-      pt: '+ 01 sessão de 45 min',
-      en: '+ 01 45-min session',
-      es: '+ 01 sesión de 45 min',
+      pt: '+ 01 sessão de 50 min',
+      en: '+ 01 50-min session',
+      es: '+ 01 sesión de 50 min',
     },
     accent: '#8A8F98',
   },
@@ -88,8 +88,8 @@ export const clubs: Club[] = [
     totalSessions: 16,
     price: 3080,
     perSession: 192.5,
-    validityMonths: 5,
-    installments: '10x R$ 340 ou 5x R$ 616',
+    validityMonths: 12,
+    maxInstallments: 5,
     pixBonus: {
       pt: '+ 02 sessões de 60 min',
       en: '+ 02 60-min sessions',
@@ -106,11 +106,10 @@ export const giftback = {
   vouchers: 2,
   voucherValue: 100,
   minutes: 60,
-  netPrice: 213,
   validityDays: 60,
   description: {
-    pt: 'Ao investir R$ 280 em uma experiência de 60 min, você recebe R$ 200 em benefícios: 02 vouchers de R$ 100 para as próximas experiências.',
-    en: 'Invest R$ 280 in a 60-min experience and get R$ 200 in benefits: 02 vouchers of R$ 100 for your next experiences.',
-    es: 'Al invertir R$ 280 en una experiencia de 60 min, recibes R$ 200 en beneficios: 02 vouchers de R$ 100 para las próximas experiencias.',
+    pt: 'Ao escolher uma experiência de 60 min, você recebe 2 vouchers de R$ 100 para usar nas suas próximas experiências.',
+    en: 'Choose a 60-min experience and receive 2 vouchers of R$ 100 to use on your next experiences.',
+    es: 'Al elegir una experiencia de 60 min, recibes 2 vouchers de R$ 100 para usar en tus próximas experiencias.',
   } as LocalizedText,
 };

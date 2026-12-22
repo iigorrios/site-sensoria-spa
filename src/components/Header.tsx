@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/routing';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import SiteSearch from '@/components/SiteSearch';
 import { cn } from '@/lib/utils';
 
 const navItems = [
@@ -54,7 +55,7 @@ export default function Header() {
         <Link href="/" data-cursor="hover" aria-label="Sensória Spa — início" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={solid ? '/images/logo/logo-verde-crop.svg' : '/images/logo/logo-branco-crop.svg'}
+            src={solid ? '/images/logo/logo-sensoria-spa-verde.png' : '/images/logo/logo-sensoria-spa-branco.png'}
             alt="Sensória Spa"
             className="h-10 w-auto md:h-12"
           />
@@ -84,7 +85,8 @@ export default function Header() {
           })}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
+          <SiteSearch light={!solid} />
           <div className="hidden lg:block">
             <LanguageSwitcher light={!solid} />
           </div>
@@ -114,7 +116,7 @@ export default function Header() {
           >
             <div className="flex items-center justify-between">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/logo/logo-branco-crop.svg" alt="Sensória Spa" className="h-8 w-auto" />
+              <img src="/images/logo/logo-sensoria-spa-branco.png" alt="Sensória Spa" className="h-8 w-auto" />
               <button onClick={() => setMenuOpen(false)} aria-label={t('close')} className="text-sensoria-white">
                 <X className="h-6 w-6" />
               </button>

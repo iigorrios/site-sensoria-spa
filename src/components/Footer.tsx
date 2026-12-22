@@ -1,9 +1,11 @@
 import { useTranslations } from 'next-intl';
+import { MessageCircle } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import LeafIcon from '@/components/ui/LeafIcon';
 import SocialLinks from '@/components/ui/SocialLinks';
 import { siteConfig } from '@/config/site';
 import { units } from '@/data/units';
+import { whatsappLink } from '@/lib/whatsapp';
 
 const navItems = [
   { href: '/experiencias', key: 'experiences' },
@@ -24,7 +26,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/logo/logo-branco-crop.svg" alt="Sensória Spa" className="h-12 w-auto md:h-14" />
+            <img src="/images/logo/logo-sensoria-spa-branco.png" alt="Sensória Spa" className="h-12 w-auto md:h-14" />
             <p className="mt-2 font-sans text-sm italic text-sensoria-fog">
               {t('footer.tagline')}
             </p>
@@ -71,6 +73,15 @@ export default function Footer() {
               {t('footer.followTitle')}
             </h3>
             <SocialLinks className="mt-5 flex-wrap text-sensoria-white/80" />
+            <a
+              href={whatsappLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="hover"
+              className="mt-5 inline-flex items-center gap-2 whitespace-nowrap text-sm text-sensoria-white/80 transition-colors hover:text-sensoria-white"
+            >
+              <MessageCircle className="h-4 w-4" /> {siteConfig.whatsappDisplay}
+            </a>
           </div>
         </div>
 

@@ -61,7 +61,7 @@ const featureCards: FeatureCard[] = [
     key: 'clubes',
     eyebrow: 'Clubes Sensória',
     title: 'Cuidado contínuo, com sessões-bônus',
-    sub: 'Pacotes de 7 a 16 sessões e vantagens exclusivas no PIX.',
+    sub: 'Clubes de 7 a 16 sessões e vantagens exclusivas no PIX.',
     cta: 'Ver clubes',
     price: `a partir de ${formatBRL(minClubSession)}/sessão`,
     image: '/images/gallery/ambiente.jpg',
@@ -121,7 +121,7 @@ export default function BioPage() {
 
         <div className="mt-5 flex flex-col items-center text-center animate-fade-up" style={fadeUp(i++)}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/logo/logo-branco-crop.svg" alt="Sensória Spa" className="h-11 w-auto" />
+          <img src="/images/logo/logo-sensoria-spa-branco.png" alt="Sensória Spa" className="h-11 w-auto" />
           <p className="mt-3 font-sans text-[11px] uppercase tracking-wide3 text-sensoria-cream/90">
             {siteConfig.tagline} · Rio &amp; Niterói
           </p>

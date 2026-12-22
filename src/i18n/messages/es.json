@@ -112,7 +112,7 @@
       "eyebrow": "Jornadas Sensoriales",
       "title": "Un regalo que queda en la memoria",
       "subtitle": "Para celebrar, regalar y vivir en pareja.",
-      "description": "Rituales sensoriales completos para regalar a quien amas, vivir una experiencia en pareja o reservar un momento solo para ti — desde la bienvenida hasta el brindis final. Un verdadero día de spa (spa day) en Río.",
+      "description": "Rituales sensoriales completos para regalar a quien amas, vivir una experiencia en pareja o reservar un momento solo para ti — desde la bienvenida hasta el cierre. Un verdadero día de spa (spa day) en Río.",
       "audienceTitle": "Perfectas para…",
       "audience": {
         "0": "Regalar a alguien especial una experiencia inolvidable",
@@ -121,7 +121,7 @@
         "3": "Reservar un refugio de cuidado y bienestar"
       },
       "offeringsTitle": "Nuestras jornadas",
-      "offeringsText": "Rituales completos, desde la bienvenida hasta el brindis.",
+      "offeringsText": "Rituales completos, desde la bienvenida hasta el cierre.",
       "formTitle": "Reserva tu jornada",
       "formText": "Deja tus datos y nuestro equipo cuida cada detalle.",
       "ctaTitle": "El regalo que recordará por semanas",
@@ -191,6 +191,10 @@
     "journeysIntro": "Rituales completos para regalar, celebrar y vivir momentos únicos.",
     "therapiesIntro": "Masajes y protocolos terapéuticos para relajar, revitalizar y aliviar tensiones.",
     "addonsIntro": "Complementa tu experiencia.",
+    "searchPlaceholder": "Buscar experiencia (ej.: drenaje, piedras calientes)",
+    "searchClear": "Limpiar búsqueda",
+    "searchResults": "{count, plural, one {# resultado} other {# resultados}} para “{query}”",
+    "searchEmpty": "No encontramos experiencias para “{query}”. Prueba otra palabra o escríbenos por WhatsApp.",
     "benefits": "Beneficios",
     "backToExperiences": "Volver a experiencias",
     "notFound": "Experiencia no encontrada",
@@ -277,7 +281,7 @@
     "badge": "Exclusivo Hotel Venit",
     "eyebrow": "Sensória Spa · Hotel Venit — Barra",
     "title": "Jornadas Exclusivas del Hotel Venit",
-    "text": "Paquetes completos de experiencia en nuestro spa dentro del Hotel Venit, en Barra — con estacionamiento cortesía y gastronomía firmada por Matera Restaurant.",
+    "text": "Jornadas completas de experiencia en nuestro spa dentro del Hotel Venit, en Barra — con estacionamiento cortesía y gastronomía firmada por Matera Restaurant.",
     "includedTitle": "Todas las jornadas del Hotel Venit incluyen",
     "gastronomyEyebrow": "Gastronomía",
     "gastronomyTitle": "Menú Sensória by Matera Restaurant",
@@ -294,21 +298,21 @@
   "clubes": {
     "eyebrow": "Clubes Sensória",
     "title": "Tu club de bienestar",
-    "subtitle": "Paquetes de sesiones con sesiones-bono y ventajas exclusivas en PIX.",
+    "subtitle": "Clubes de sesiones con sesiones-bono y ventajas exclusivas en PIX.",
     "plansTitle": "Elige tu club",
     "plansText": "Cuanto mayor el plan, más sesiones de bono recibes.",
     "sessionOf": "Sesiones de {min} min",
-    "investLine": "Invierte en {invest} sesiones y gana +{bonus}",
+    "investLine": "Al adquirir {invest} sesiones, gana +{bonus}",
     "sessions": "sesiones",
     "perSession": "por sesión",
     "atSight": "al contado",
-    "installments": "En cuotas: {plan}",
-    "validity": "Validez: {months} meses",
+    "installments": "Hasta {n} cuotas sin interés de {value}",
+    "validity": "Validez: {months, plural, =12 {1 año} other {# meses}}",
     "pixBonus": "Bono exclusivo · PIX",
     "bestValue": "Más completo",
     "giftbackEyebrow": "Giftback · Cash Back",
     "giftbackTitle": "Recibe beneficios de vuelta",
-    "giftbackHighlight": "Experiencia de {min} min por {price}",
+    "giftbackHighlight": "Pagas {price} y recibes {benefits} de vuelta",
     "giftbackNote": "Voucher no acumulable · Validez {days} días",
     "ctaTitle": "Forma parte del Club Sensória",
     "ctaText": "Habla con nosotros por WhatsApp y elige el plan ideal para ti."
@@ -354,6 +358,21 @@
     "on": "Desactivar sonido",
     "off": "Activar sonido"
   },
+  "search": {
+    "open": "Buscar en el sitio",
+    "placeholder": "¿Qué buscas? Ej.: drenaje, piedras calientes, Leblon",
+    "close": "Cerrar búsqueda",
+    "hint": "Busca por experiencia, técnica, club, sede o duda.",
+    "empty": "No encontramos nada para “{query}”. Prueba otra palabra o escríbenos por WhatsApp.",
+    "groups": {
+      "experiences": "Experiencias",
+      "addons": "Adicionales",
+      "clubs": "Clubes",
+      "units": "Sedes",
+      "pages": "Páginas",
+      "faq": "Preguntas"
+    }
+  },
   "footer": {
     "tagline": "Carioca por Naturaleza",
     "nav": "Navegación",
@@ -380,6 +399,6 @@
     "jornadasTitle": "Jornadas Sensoriales · Sensória Spa",
     "jornadasDescription": "Spa day / day spa en Río: rituales sensoriales para regalar, celebrar y vivir en pareja. Un día de spa completo en Río de Janeiro y Niterói.",
     "clubesTitle": "Clubes Sensória · Sensória Spa",
-    "clubesDescription": "Clubes Sensória: paquetes de 7 a 16 sesiones de 30, 50 o 60 min con sesiones de regalo y ventajas en PIX. Úsalos en cualquier sede de Río y Niterói."
+    "clubesDescription": "Clubes Sensória: de 7 a 16 sesiones de 30, 50 o 60 min con sesiones de regalo y ventajas en PIX. Úsalos en cualquier sede de Río y Niterói."
   }
 }

@@ -112,7 +112,7 @@
       "eyebrow": "Sensory Journeys",
       "title": "A gift that stays in memory",
       "subtitle": "To celebrate, to gift, to share as a couple.",
-      "description": "Complete sensory rituals to gift someone you love, share an experience as a couple or reserve a moment just for yourself — from welcome to the final toast. A true spa day in Rio.",
+      "description": "Complete sensory rituals to gift someone you love, share an experience as a couple or reserve a moment just for yourself — from welcome to closing. A true spa day in Rio.",
       "audienceTitle": "Perfect for…",
       "audience": {
         "0": "Gifting someone special an unforgettable experience",
@@ -121,7 +121,7 @@
         "3": "Reserving a refuge of care and wellbeing"
       },
       "offeringsTitle": "Our journeys",
-      "offeringsText": "Complete rituals, from welcome to the toast.",
+      "offeringsText": "Complete rituals, from welcome to closing.",
       "formTitle": "Reserve your journey",
       "formText": "Leave your details and our team takes care of every detail.",
       "ctaTitle": "The gift they'll remember for weeks",
@@ -191,6 +191,10 @@
     "journeysIntro": "Complete rituals to gift, celebrate and live unique moments.",
     "therapiesIntro": "Massages and therapeutic protocols to relax, revitalize and relieve tension.",
     "addonsIntro": "Complement your experience.",
+    "searchPlaceholder": "Search experiences (e.g. drainage, hot stones)",
+    "searchClear": "Clear search",
+    "searchResults": "{count, plural, one {# result} other {# results}} for “{query}”",
+    "searchEmpty": "No experiences found for “{query}”. Try another word or message us on WhatsApp.",
     "benefits": "Benefits",
     "backToExperiences": "Back to experiences",
     "notFound": "Experience not found",
@@ -277,7 +281,7 @@
     "badge": "Hotel Venit exclusive",
     "eyebrow": "Sensória Spa · Hotel Venit — Barra",
     "title": "Hotel Venit Exclusive Journeys",
-    "text": "Complete experience packages at our spa inside Hotel Venit, in Barra — with complimentary parking and cuisine by Matera Restaurant.",
+    "text": "Complete experience journeys at our spa inside Hotel Venit, in Barra — with complimentary parking and cuisine by Matera Restaurant.",
     "includedTitle": "Every Hotel Venit journey includes",
     "gastronomyEyebrow": "Cuisine",
     "gastronomyTitle": "Sensória Menu by Matera Restaurant",
@@ -294,21 +298,21 @@
   "clubes": {
     "eyebrow": "Sensória Clubs",
     "title": "Your wellness club",
-    "subtitle": "Session packages with bonus sessions and exclusive PIX perks.",
+    "subtitle": "Session clubs with bonus sessions and exclusive PIX perks.",
     "plansTitle": "Choose your club",
     "plansText": "The bigger the plan, the more bonus sessions you get.",
     "sessionOf": "{min}-min sessions",
-    "investLine": "Invest in {invest} sessions and get +{bonus}",
+    "investLine": "Get {invest} sessions and earn +{bonus}",
     "sessions": "sessions",
     "perSession": "per session",
     "atSight": "upfront",
-    "installments": "Installments: {plan}",
-    "validity": "Valid for {months} months",
+    "installments": "Up to {n} interest-free installments of {value}",
+    "validity": "Valid for {months, plural, =12 {1 year} other {# months}}",
     "pixBonus": "Exclusive bonus · PIX",
     "bestValue": "Most complete",
     "giftbackEyebrow": "Giftback · Cash Back",
     "giftbackTitle": "Get benefits back",
-    "giftbackHighlight": "{min}-min experience for {price}",
+    "giftbackHighlight": "You pay {price} and get {benefits} back",
     "giftbackNote": "Non-cumulative voucher · Valid for {days} days",
     "ctaTitle": "Join the Sensória Club",
     "ctaText": "Message us on WhatsApp and choose the plan that's right for you."
@@ -354,6 +358,21 @@
     "on": "Mute sound",
     "off": "Enable sound"
   },
+  "search": {
+    "open": "Search the site",
+    "placeholder": "What are you looking for? E.g. drainage, hot stones, Leblon",
+    "close": "Close search",
+    "hint": "Search by experience, technique, club, location or question.",
+    "empty": "Nothing found for “{query}”. Try another word or message us on WhatsApp.",
+    "groups": {
+      "experiences": "Experiences",
+      "addons": "Add-ons",
+      "clubs": "Clubs",
+      "units": "Locations",
+      "pages": "Pages",
+      "faq": "FAQ"
+    }
+  },
   "footer": {
     "tagline": "Carioca by Nature",
     "nav": "Navigation",
@@ -380,6 +399,6 @@
     "jornadasTitle": "Sensory Journeys · Sensória Spa",
     "jornadasDescription": "Spa day / day spa in Rio: sensory rituals to gift, celebrate and share as a couple. A complete spa day in Rio de Janeiro and Niterói.",
     "clubesTitle": "Sensória Clubs · Sensória Spa",
-    "clubesDescription": "Sensória Clubs: packages of 7 to 16 sessions of 30, 50 or 60 min with bonus sessions and PIX perks. Use them at any location in Rio and Niterói."
+    "clubesDescription": "Sensória Clubs: 7 to 16 sessions of 30, 50 or 60 min with bonus sessions and PIX perks. Use them at any location in Rio and Niterói."
   }
 }

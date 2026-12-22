@@ -9,6 +9,8 @@ export const siteConfig = {
 
   // WhatsApp central = número da SensorIA (atendimento por IA). Formato internacional, só dígitos.
   whatsapp: '552131960619',
+  // Mesmo número, formatado para exibição (Contato e rodapé).
+  whatsappDisplay: '(21) 3196-0619',
 
   email: 'contato@sensoriaspa.com.br', // TODO: confirmar e-mail oficial
   instagram: 'https://www.instagram.com/sensoriaspa/',
