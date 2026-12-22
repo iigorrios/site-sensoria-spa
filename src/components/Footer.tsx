@@ -26,7 +26,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/logo/logo-sensoria-spa-branco.png" alt="Sensória Spa" className="h-12 w-auto md:h-14" />
+            <img src="/images/logo/logo-sensoria-spa-branco.png" alt="Sensória Spa" width={1024} height={300} className="h-12 w-auto md:h-14" />
             <p className="mt-2 font-sans text-sm italic text-sensoria-fog">
               {t('footer.tagline')}
             </p>

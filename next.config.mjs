@@ -15,6 +15,12 @@ const nextConfig = {
         source: '/llms.txt',
         headers: [{ key: 'Content-Type', value: 'text/plain; charset=utf-8' }],
       },
+      // Imagens e vídeos da pasta public: 30 dias no navegador (sem hash no nome,
+      // por isso não usamos "immutable"); depois revalida em segundo plano.
+      {
+        source: '/:dir(images|videos)/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }],
+      },
     ];
   },
   async redirects() {

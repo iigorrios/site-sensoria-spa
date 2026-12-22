@@ -176,6 +176,22 @@ html.lenis body {
   overflow: hidden;
 }
 
+/* Entrada do parágrafo do hero em CSS puro: aparece sem esperar o JavaScript,
+   o que reduz o tempo do "maior elemento visível" medido pelo Google. */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hero-fade-up {
+  animation: hero-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
+}
+
 /* Respeita quem prefere menos movimento */
 @media (prefers-reduced-motion: reduce) {
   *,
