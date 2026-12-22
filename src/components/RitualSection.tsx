@@ -9,8 +9,7 @@ const STEPS = 4;
 
 /**
  * "O ritual Sensória": a tela fica presa (sticky) enquanto a pessoa rola, e as quatro etapas de toda
- * experiência se acendem uma por vez. O fundo vai do verde ao claro, como quem desacelera. O ramo de
- * eucalipto que aparece aqui é o do ScrollSprig, que acompanha a home inteira.
+ * experiência se acendem uma por vez. O fundo vai do verde ao claro, como quem desacelera.
  * Todo o texto fica no HTML (bom para Google e leitores de tela); só a etapa atual aparece.
  */
 export default function RitualSection() {
