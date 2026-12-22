@@ -152,6 +152,38 @@
     "scroll": "Desplázate para descubrir"
   },
   "home": {
+    "elements": {
+      "eyebrow": "Los elementos de Sensória",
+      "title": "Naturaleza en cada detalle",
+      "lines": {
+        "0": "Piedras volcánicas calientes, pindas de hierbas y aceites esenciales exclusivos para el toque de cada terapia.",
+        "1": "Sales terapéuticas y manzanilla en el baño de pies del Grounding Ritual, que abre toda experiencia.",
+        "2": "Velas aromáticas, té y toallas suaves para cerrar sin prisa."
+      },
+      "cta": "Conocer las experiencias"
+    },
+    "ritual": {
+      "eyebrow": "El ritual Sensória",
+      "title": "Toda experiencia Sensória sigue el mismo ritual",
+      "steps": {
+        "0": {
+          "word": "Bienvenida",
+          "text": "Llegas, cambias la prisa por la bata y eliges tu té. Aquí el tiempo empieza a desacelerar."
+        },
+        "1": {
+          "word": "Grounding Ritual",
+          "text": "El baño de pies con agua tibia, sales y manzanilla abre la experiencia y devuelve tu atención al cuerpo."
+        },
+        "2": {
+          "word": "Terapia",
+          "text": "Toque consciente, aceites esenciales exclusivos y productos naturales, al ritmo que tu cuerpo pide."
+        },
+        "3": {
+          "word": "Cierre",
+          "text": "Una vuelta sin prisa, con té y un momento solo tuyo, para llevarte la calma contigo."
+        }
+      }
+    },
     "introEyebrow": "Carioca por Naturaleza",
     "introTitle": "El cuidado genuino se une a la sofisticación natural",
     "introText": "Desde hace 24 años llevamos lo mejor de la naturaleza a tu día a día. Cada experiencia está diseñada para equilibrar cuerpo, mente y espíritu — un refugio de serenidad en medio del ritmo de la ciudad.",
@@ -372,6 +404,17 @@
       "pages": "Páginas",
       "faq": "Preguntas"
     }
+  },
+  "chapters": {
+    "label": "Capítulos de la página",
+    "inicio": "Inicio",
+    "ritual": "Ritual",
+    "experiencias": "Experiencias",
+    "natureza": "Naturaleza",
+    "elementos": "Detalles",
+    "presente": "Regalo",
+    "unidades": "Sedes",
+    "agendar": "Reservar"
   },
   "footer": {
     "tagline": "Carioca por Naturaleza",
