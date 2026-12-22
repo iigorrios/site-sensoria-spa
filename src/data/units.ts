@@ -47,9 +47,10 @@ export const units: Unit[] = [
     mapsQuery: 'BodyTech Visconde de Pirajá 365 Ipanema Rio de Janeiro RJ 22410-003',
     mapsUrl: 'https://maps.app.goo.gl/gzqNUwfhEjLdG8E46',
     hours: [
-      { labelKey: 'weekdays', value: '09:00 – 21:00' },
-      { labelKey: 'satHoliday', value: '09:00 – 18:00' },
+      { labelKey: 'weekdays', value: '08:00 – 21:00' },
+      { labelKey: 'saturday', value: '08:00 – 18:00' },
       { labelKey: 'sunday', value: null },
+      { labelKey: 'holiday', value: '09:00 – 18:00' },
     ],
   },
   {
@@ -62,9 +63,10 @@ export const units: Unit[] = [
     mapsQuery: 'BodyTech General Urquiza 102 Leblon Rio de Janeiro RJ',
     mapsUrl: 'https://maps.app.goo.gl/WT3uotVp9J5r8Cj58',
     hours: [
-      { labelKey: 'weekdays', value: '09:00 – 21:00' },
-      { labelKey: 'saturday', value: '09:00 – 18:00' },
-      { labelKey: 'sunHoliday', value: '09:00 – 14:00' },
+      { labelKey: 'weekdays', value: '08:00 – 21:00' },
+      { labelKey: 'saturday', value: '08:00 – 18:00' },
+      { labelKey: 'sunday', value: '09:00 – 14:00' },
+      { labelKey: 'holiday', value: '09:00 – 18:00' },
     ],
   },
   {
