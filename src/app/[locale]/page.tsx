@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ArrowRight, ArrowUpRight, Leaf, Sparkles, HandHeart, ShoppingBag } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, ShoppingBag } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import HeroVideo from '@/components/HeroVideo';
 import SectionHeading from '@/components/ui/SectionHeading';
@@ -174,12 +174,13 @@ export default async function HomePage({
             />
             <div className="mt-10 grid grid-cols-3 gap-6">
               {[
-                { icon: Leaf, label: 'Natural' },
-                { icon: HandHeart, label: 'Cruelty-free' },
-                { icon: Sparkles, label: 'Vegano' },
+                { icon: 'selo-natural', label: 'Natural' },
+                { icon: 'selo-cruelty-free', label: 'Cruelty-free' },
+                { icon: 'selo-vegano', label: 'Vegano' },
               ].map((item, i) => (
                 <Reveal key={item.label} index={i} className="flex flex-col items-start gap-2">
-                  <item.icon className="h-6 w-6 text-sensoria-cream" />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/images/icones/${item.icon}.webp`} alt="" aria-hidden width={256} height={256} loading="lazy" className="h-12 w-12" />
                   <span className="font-sans text-xs uppercase tracking-wide2 text-sensoria-white/80">
                     {item.label}
                   </span>
