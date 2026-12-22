@@ -6,6 +6,7 @@ import ContactForm from '@/components/ContactForm';
 import LeadDialog from '@/components/LeadDialog';
 import { siteConfig } from '@/config/site';
 import { alternatesFor } from '@/lib/seo';
+import { whatsappLink } from '@/lib/whatsapp';
 import { units } from '@/data/units';
 import type { Locale } from '@/data/experiences';
 
@@ -53,6 +54,9 @@ export default async function ContactPage({
               </div>
 
               <div className="mt-8 flex flex-col gap-3 border-t border-white/15 pt-6 text-sm">
+                <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sensoria-white/85 hover:text-sensoria-white">
+                  <MessageCircle className="h-4 w-4" /> {siteConfig.whatsappDisplay}
+                </a>
                 <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2 text-sensoria-white/85 hover:text-sensoria-white">
                   <Mail className="h-4 w-4" /> {siteConfig.email}
                 </a>

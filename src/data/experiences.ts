@@ -299,7 +299,7 @@ export const terapias: Experience[] = [
     category: 'terapia',
     image: '/images/experiences/terapias/brisa.jpg',
     name: { pt: 'Brisa', en: 'Brisa', es: 'Brisa' },
-    subtitle: { pt: 'Serenidade e sono renovado.', en: 'Serenity and renewed sleep.', es: 'Serenidad y sueño renovado.' },
+    subtitle: { pt: 'Serenidade e um descanso de mais qualidade.', en: 'Serenity and better-quality rest.', es: 'Serenidad y un descanso de más calidad.' },
     description: {
       pt: 'Como uma brisa em um jardim sereno, movimentos ritmados e precisos acalmam a mente e relaxam os músculos. Uma pausa revigorante que melhora a qualidade do sono e renova as energias. A Brisa é a nossa massagem relaxante.',
       en: 'Like a breeze in a serene garden, rhythmic, precise movements calm the mind and relax the muscles. A revitalizing pause that improves sleep quality and renews your energy. Brisa is our signature relaxing massage.',
@@ -542,7 +542,7 @@ export const terapias: Experience[] = [
     category: 'terapia',
     image: '/images/experiences/terapias/equilibrio.jpg',
     name: { pt: 'Equilíbrio', en: 'Balance', es: 'Equilibrio' },
-    subtitle: { pt: 'Reflexologia podal terapêutica.', en: 'Therapeutic foot reflexology.', es: 'Reflexología podal terapéutica.' },
+    subtitle: { pt: 'Reflexologia podal.', en: 'Foot reflexology.', es: 'Reflexología podal.' },
     description: {
       pt: 'Os pés como um mapa para redescobrir o equilíbrio. Pressões aplicadas em pontos específicos, de acordo com a sua individualidade, refletem em regiões e órgãos do corpo, desencadeando benefícios por todo o organismo.',
       en: 'The feet as a map to rediscover balance. Pressure applied to specific points, according to your individuality, reflects on regions and organs of the body, triggering benefits throughout the whole system.',
@@ -594,7 +594,7 @@ export const adicionais: Addon[] = [
   },
   {
     slug: 'velas-terapeuticas',
-    name: { pt: 'Velas Terapêuticas', en: 'Therapeutic Candles', es: 'Velas Terapéuticas' },
+    name: { pt: 'Velas Aromáticas', en: 'Aromatic Candles', es: 'Velas Aromáticas' },
     description: {
       pt: 'Velas naturais com óleos essenciais que hidratam a pele e envolvem em aroma relaxante.',
       en: 'Natural candles with essential oils that hydrate the skin and wrap you in a relaxing aroma.',
@@ -606,9 +606,9 @@ export const adicionais: Addon[] = [
     slug: 'pindas-chinesas',
     name: { pt: 'Pindas Chinesas', en: 'Chinese Poultices', es: 'Pindas Chinas' },
     description: {
-      pt: 'Bolsas artesanais aquecidas com ervas medicinais que aliviam tensões musculares.',
-      en: 'Artisanal pouches heated with medicinal herbs that relieve muscle tension.',
-      es: 'Bolsas artesanales calientes con hierbas medicinales que alivian tensiones musculares.',
+      pt: 'Bolsas artesanais aquecidas com ervas aromáticas que favorecem o relaxamento muscular.',
+      en: 'Artisanal pouches heated with aromatic herbs that encourage muscle relaxation.',
+      es: 'Bolsas artesanales calientes con hierbas aromáticas que favorecen la relajación muscular.',
     },
     prices: [{ duration: '', individual: 60 }],
   },

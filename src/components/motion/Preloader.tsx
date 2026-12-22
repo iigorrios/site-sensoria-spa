@@ -30,7 +30,7 @@ export default function Preloader() {
           exit={{ opacity: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }}
         >
           <motion.img
-            src="/images/logo/logo-branco-crop.svg"
+            src="/images/logo/logo-sensoria-spa-branco.png"
             alt="Sensória Spa"
             className="h-16 w-auto md:h-24"
             initial={{ opacity: 0, scale: 0.92 }}
