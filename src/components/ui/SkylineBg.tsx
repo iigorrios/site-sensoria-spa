@@ -1,5 +1,5 @@
 /**
- * Skyline do Rio (icone-rj.png) como fundo, ancorado na base da seção.
+ * Skyline do Rio (icone-rj.webp) como fundo, ancorado na base da seção.
  * O conteúdo da seção deve ficar em `relative z-10`. Usar em uma section
  * `relative overflow-hidden` com a classe `SKYLINE_SECTION_PADDING`, que
  * reserva espaço para o desenho no mobile (lá ele fica abaixo do CTA, não atrás).
@@ -18,7 +18,9 @@ export default function SkylineBg() {
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/images/decor/icone-rj.png"
+        src="/images/decor/icone-rj.webp"
+        width={2359}
+        height={763}
         alt=""
         className="block h-[190px] w-auto max-w-none sm:h-[230px] md:h-auto md:w-full"
       />

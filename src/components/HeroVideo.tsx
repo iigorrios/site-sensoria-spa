@@ -1,6 +1,7 @@
 'use client';
 
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import LeadDialog from '@/components/LeadDialog';
@@ -60,21 +61,59 @@ export default function HeroVideo({
   const y = useTransform(scrollYProgress, [0, 1], ['0%', '20%']);
   const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
+  // A foto de capa aparece na hora, em 1920×1080 (unoptimized, ~45 KB), igual ao
+  // primeiro quadro do vídeo, para a troca foto → vídeo não ter salto.
+  // O vídeo só começa a baixar depois que a página terminou de carregar, numa
+  // versão menor no celular; quem pede menos movimento ou economia de dados fica só com a foto.
+  const [videoSrc, setVideoSrc] = useState<string | null>(null);
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (reduce || saveData) return;
+    const pick = () =>
+      setVideoSrc(
+        window.matchMedia('(max-width: 767px)').matches ? '/videos/hero-mobile.mp4' : '/videos/hero-desktop.mp4',
+      );
+    const start = () => {
+      const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
+      if (w.requestIdleCallback) w.requestIdleCallback(pick, { timeout: 2000 });
+      else setTimeout(pick, 300);
+    };
+    if (document.readyState === 'complete') start();
+    else {
+      window.addEventListener('load', start, { once: true });
+      return () => window.removeEventListener('load', start);
+    }
+  }, []);
+
   return (
     <section ref={ref} className="relative h-[100svh] w-full overflow-hidden bg-sensoria-green">
-      {/* Vídeo de fundo — cai para o poster quando /videos/hero.mp4 ainda não existe */}
+      {/* Foto de capa imediata + vídeo de fundo carregado depois */}
       <motion.div style={{ y }} className="absolute inset-0 h-[120%]">
-        <video
-          className="h-full w-full object-cover"
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster="/images/hero/hero-poster.jpg"
-        >
-          <source src="/videos/hero.mp4" type="video/mp4" />
-          <source src="/videos/hero.webm" type="video/webm" />
-        </video>
+        <Image
+          src="/images/hero/hero-poster.webp"
+          alt=""
+          fill
+          priority
+          unoptimized
+          sizes="100vw"
+          className="object-cover"
+        />
+        {videoSrc && (
+          <video
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${playing ? 'opacity-100' : 'opacity-0'}`}
+            src={videoSrc}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            aria-hidden
+            onPlaying={() => setPlaying(true)}
+          />
+        )}
       </motion.div>
 
       {/* Overlays de legibilidade */}
@@ -100,14 +139,9 @@ export default function HeroVideo({
             <RevealWords text={subtitle} className="mt-1 block italic text-sensoria-fog" />
           </h1>
 
-          <motion.p
-            className="mt-8 max-w-xl text-base leading-relaxed text-sensoria-white/85 md:text-lg"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          >
+          <p className="hero-fade-up mt-8 max-w-xl text-base leading-relaxed text-sensoria-white/85 md:text-lg">
             {description}
-          </motion.p>
+          </p>
 
           <motion.div
             className="mt-10"

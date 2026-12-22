@@ -6,8 +6,8 @@ import LeafAccent from './LeafAccent';
 
 /**
  * Ícone decorativo de ramo (folha) em PNG.
- *  - tone="green"  → fundos claros (branco/creme/fog)  → ramo-verde.png
- *  - tone="light"  → fundos escuros (verde/grafite)     → ramo-creme.png
+ *  - tone="green"  → fundos claros (branco/creme/fog)  → ramo-verde.webp
+ *  - tone="light"  → fundos escuros (verde/grafite)     → ramo-creme.webp
  *
  * Arquivos esperados em `public/images/decor/`. Enquanto não existirem, faz
  * fallback automático para o desenho vetorial atual (nada quebra).
@@ -31,13 +31,15 @@ export default function LeafIcon({
 
   if (failed) return <LeafAccent className={className} />;
 
-  const src = tone === 'light' ? '/images/decor/ramo-creme.png' : '/images/decor/ramo-verde.png';
+  const src = tone === 'light' ? '/images/decor/ramo-creme.webp' : '/images/decor/ramo-verde.webp';
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       ref={ref}
       src={src}
       alt=""
+      width={600}
+      height={397}
       aria-hidden
       onError={() => setFailed(true)}
       className={cn('inline-block h-auto', className)}

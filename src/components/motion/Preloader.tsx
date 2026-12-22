@@ -32,6 +32,8 @@ export default function Preloader() {
           <motion.img
             src="/images/logo/logo-sensoria-spa-branco.png"
             alt="Sensória Spa"
+            width={1024}
+            height={300}
             className="h-16 w-auto md:h-24"
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
