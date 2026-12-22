@@ -63,7 +63,7 @@ export default function HeroVideo({
 
   // A foto de capa aparece na hora, em 1920×1080 (unoptimized, ~45 KB), igual ao
   // primeiro quadro do vídeo, para a troca foto → vídeo não ter salto.
-  // O vídeo só começa a baixar depois que a página terminou de carregar, numa
+  // O vídeo só começa a baixar ~2,5 s depois que a página terminou de carregar, numa
   // versão menor no celular; quem pede menos movimento ou economia de dados fica só com a foto.
   const [videoSrc, setVideoSrc] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
@@ -78,8 +78,12 @@ export default function HeroVideo({
       );
     const start = () => {
       const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
-      if (w.requestIdleCallback) w.requestIdleCallback(pick, { timeout: 2000 });
-      else setTimeout(pick, 300);
+      // Espera ~2,5 s depois do carregamento para o download do vídeo não
+      // competir com o texto do topo (métrica LCP).
+      setTimeout(() => {
+        if (w.requestIdleCallback) w.requestIdleCallback(pick, { timeout: 2000 });
+        else pick();
+      }, 2500);
     };
     if (document.readyState === 'complete') start();
     else {

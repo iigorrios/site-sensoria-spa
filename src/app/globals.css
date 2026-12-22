@@ -4,8 +4,8 @@
 
 /*
   Fontes da marca (licenciadas — arquivos completos em /public/fonts).
-  Versão completa (não-DEMO): possui acentos e números. Cada arquivo .otf é um
-  peso; o navegador só baixa os pesos realmente usados. Ver public/ASSETS.md.
+  Versão completa (não-DEMO): possui acentos e números. Cada arquivo é um peso,
+  servido em .woff2 (convertido dos .otf originais, ~45% menor); o navegador só baixa os pesos realmente usados. Ver public/ASSETS.md.
 
   Galano Classic  → texto (--font-sans)
   Alga            → títulos/display (--font-display)
@@ -14,56 +14,56 @@
 /* ---- Galano Classic (texto) ---- */
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicLight.otf') format('opentype');
+  src: url('/fonts/GalanoClassicLight.woff2') format('woff2');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicRegular.otf') format('opentype');
+  src: url('/fonts/GalanoClassicRegular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicItalic.otf') format('opentype');
+  src: url('/fonts/GalanoClassicItalic.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicMedium.otf') format('opentype');
+  src: url('/fonts/GalanoClassicMedium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicSemiBold.otf') format('opentype');
+  src: url('/fonts/GalanoClassicSemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicBold.otf') format('opentype');
+  src: url('/fonts/GalanoClassicBold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicBoldItalic.otf') format('opentype');
+  src: url('/fonts/GalanoClassicBoldItalic.woff2') format('woff2');
   font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: 'Galano Classic';
-  src: url('/fonts/GalanoClassicExtraBold.otf') format('opentype');
+  src: url('/fonts/GalanoClassicExtraBold.woff2') format('woff2');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -72,14 +72,14 @@
 /* ---- Alga (títulos/display) ---- */
 @font-face {
   font-family: 'Alga';
-  src: url('/fonts/fonnts.com-Alga-Extralight-.otf') format('opentype');
+  src: url('/fonts/fonnts.com-Alga-Extralight-.woff2') format('woff2');
   font-weight: 200;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Alga';
-  src: url('/fonts/fonnts.com-Alga-Light.otf') format('opentype');
+  src: url('/fonts/fonnts.com-Alga-Light.woff2') format('woff2');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -87,28 +87,28 @@
 @font-face {
   /* Não há regular upright limpo na família; Medium é o upright de referência. */
   font-family: 'Alga';
-  src: url('/fonts/fonnts.com-Alga-Medium.otf') format('opentype');
+  src: url('/fonts/fonnts.com-Alga-Medium.woff2') format('woff2');
   font-weight: 400 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Alga';
-  src: url('/fonts/Alga.otf') format('opentype');
+  src: url('/fonts/Alga.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: 'Alga';
-  src: url('/fonts/fonnts.com-Alga-Semibold-.otf') format('opentype');
+  src: url('/fonts/fonnts.com-Alga-Semibold-.woff2') format('woff2');
   font-weight: 600 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Alga';
-  src: url('/fonts/fonnts.com-Alga-Semibold-Italic.otf') format('opentype');
+  src: url('/fonts/fonnts.com-Alga-Semibold-Italic.woff2') format('woff2');
   font-weight: 600 700;
   font-style: italic;
   font-display: swap;
@@ -189,7 +189,7 @@ html.lenis body {
   }
 }
 .hero-fade-up {
-  animation: hero-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
+  animation: hero-fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
 }
 
 /* Respeita quem prefere menos movimento */

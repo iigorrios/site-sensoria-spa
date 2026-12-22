@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 
 /**
- * Preloader de marca, exibido apenas na primeira carga da sessão.
+ * Preloader de marca, exibido apenas na primeira carga da sessão (0,8 s + 0,4 s de saída).
  */
 export default function Preloader() {
   const [visible, setVisible] = useState(false);
@@ -17,7 +17,7 @@ export default function Preloader() {
     const t = setTimeout(() => {
       setVisible(false);
       sessionStorage.setItem('sensoria-preloaded', '1');
-    }, 1800);
+    }, 800);
     return () => clearTimeout(t);
   }, []);
 
@@ -27,7 +27,7 @@ export default function Preloader() {
         <motion.div
           className="fixed inset-0 z-[100] flex items-center justify-center bg-sensoria-green"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }}
+          exit={{ opacity: 0, transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] } }}
         >
           <motion.img
             src="/images/logo/logo-sensoria-spa-branco.png"
@@ -37,7 +37,7 @@ export default function Preloader() {
             className="h-16 w-auto md:h-24"
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           />
         </motion.div>
       )}

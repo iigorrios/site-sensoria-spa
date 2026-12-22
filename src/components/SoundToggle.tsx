@@ -66,7 +66,7 @@ export default function SoundToggle() {
 
   return (
     <>
-      <audio ref={audioRef} loop preload="auto">
+      <audio ref={audioRef} loop preload="none">
         <source src="/audio/ambient.mp3" type="audio/mpeg" />
       </audio>
 
