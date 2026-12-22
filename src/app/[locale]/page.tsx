@@ -8,6 +8,8 @@ import Parallax from '@/components/motion/Parallax';
 import LeadForm from '@/components/LeadForm';
 import LeadDialog from '@/components/LeadDialog';
 import GiftCard from '@/components/GiftCard';
+import RitualSection from '@/components/RitualSection';
+import ChapterNav from '@/components/ChapterNav';
 import MagneticButton from '@/components/ui/MagneticButton';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
 import LeafIcon from '@/components/ui/LeafIcon';
@@ -46,14 +48,17 @@ export default async function HomePage({
 
   return (
     <>
-      <HeroVideo
-        eyebrow={th('eyebrow')}
-        title={th('title')}
-        subtitle={th('subtitle')}
-        description={th('description')}
-        scrollLabel={th('scroll')}
-        ctaLabel={tc('bookWhatsapp')}
-      />
+      <ChapterNav />
+      <div id="inicio">
+        <HeroVideo
+          eyebrow={th('eyebrow')}
+          title={th('title')}
+          subtitle={th('subtitle')}
+          description={th('description')}
+          scrollLabel={th('scroll')}
+          ctaLabel={tc('bookWhatsapp')}
+        />
+      </div>
 
       {/* Intro */}
       <section className="bg-sensoria-white py-24 md:py-36">
@@ -87,8 +92,11 @@ export default async function HomePage({
         </div>
       </section>
 
+      {/* O ritual Sensória: tela presa no scroll, quatro etapas */}
+      <RitualSection />
+
       {/* Dois caminhos: Terapias e Jornadas */}
-      <section className="bg-sensoria-fog/40 py-24 md:py-36">
+      <section id="experiencias" className="bg-sensoria-fog/40 py-24 md:py-36">
         <div className="container-editorial">
           <SectionHeading
             eyebrow={t('pathsEyebrow')}
@@ -145,7 +153,7 @@ export default async function HomePage({
       </section>
 
       {/* Filosofia natural */}
-      <section className="relative overflow-hidden bg-sensoria-green py-24 text-sensoria-white md:py-36">
+      <section id="natureza" className="relative overflow-hidden bg-sensoria-green py-24 text-sensoria-white md:py-36">
         <div className="container-editorial grid gap-14 md:grid-cols-2 md:items-center">
           <Parallax offset={40} className="order-2 aspect-[4/5] rounded-2xl md:order-1 md:aspect-square">
             <ImagePlaceholder
@@ -198,10 +206,12 @@ export default async function HomePage({
       </section>
 
       {/* Cartão Presente */}
-      <GiftCard />
+      <div id="presente">
+        <GiftCard />
+      </div>
 
       {/* Unidades */}
-      <section className="bg-sensoria-white py-24 md:py-36">
+      <section id="unidades" className="bg-sensoria-white py-24 md:py-36">
         <div className="container-editorial">
           <SectionHeading eyebrow={t('unitsEyebrow')} title={t('unitsTitle')} align="center" className="mx-auto" />
           <div className="mt-14 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">

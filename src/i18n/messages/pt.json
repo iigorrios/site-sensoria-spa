@@ -152,6 +152,28 @@
     "scroll": "Role para descobrir"
   },
   "home": {
+    "ritual": {
+      "eyebrow": "O ritual Sensória",
+      "title": "Toda experiência Sensória segue o mesmo ritual",
+      "steps": {
+        "0": {
+          "word": "Acolhimento",
+          "text": "Você chega, troca a pressa pelo roupão e escolhe o seu chá. Aqui o tempo começa a desacelerar."
+        },
+        "1": {
+          "word": "Grounding Ritual",
+          "text": "O escalda-pés com água morna, sais e camomila abre a experiência e traz a sua atenção de volta para o corpo."
+        },
+        "2": {
+          "word": "Terapia",
+          "text": "Toque consciente, óleos essenciais exclusivos e produtos naturais, no ritmo que o seu corpo pede."
+        },
+        "3": {
+          "word": "Encerramento",
+          "text": "Uma volta sem pressa, com chá e um momento só seu, para levar a calma com você."
+        }
+      }
+    },
     "introEyebrow": "Carioca por Natureza",
     "introTitle": "O cuidado genuíno encontra a sofisticação natural",
     "introText": "Há 24 anos levamos o melhor da natureza para o seu dia a dia. Cada experiência é desenhada para equilibrar corpo, mente e espírito — um refúgio de serenidade em meio ao ritmo da cidade.",
@@ -372,6 +394,16 @@
       "pages": "Páginas",
       "faq": "Dúvidas"
     }
+  },
+  "chapters": {
+    "label": "Capítulos da página",
+    "inicio": "Início",
+    "ritual": "Ritual",
+    "experiencias": "Experiências",
+    "natureza": "Natureza",
+    "presente": "Presente",
+    "unidades": "Unidades",
+    "agendar": "Agendar"
   },
   "footer": {
     "tagline": "Carioca por Natureza",

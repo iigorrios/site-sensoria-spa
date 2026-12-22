@@ -152,6 +152,28 @@
     "scroll": "Scroll to discover"
   },
   "home": {
+    "ritual": {
+      "eyebrow": "The Sensória ritual",
+      "title": "Every Sensória experience follows the same ritual",
+      "steps": {
+        "0": {
+          "word": "Welcome",
+          "text": "You arrive, trade the rush for a robe and choose your tea. Here, time starts to slow down."
+        },
+        "1": {
+          "word": "Grounding Ritual",
+          "text": "A warm foot bath with salts and chamomile opens the experience and brings your attention back to your body."
+        },
+        "2": {
+          "word": "Therapy",
+          "text": "Mindful touch, exclusive essential oils and natural products, at the pace your body asks for."
+        },
+        "3": {
+          "word": "Closing",
+          "text": "An unhurried return, with tea and a moment of your own, so you take the calm with you."
+        }
+      }
+    },
     "introEyebrow": "Carioca by Nature",
     "introTitle": "Genuine care meets natural sophistication",
     "introText": "For 24 years we have been bringing the best of nature into your everyday life. Each experience is designed to balance body, mind and spirit — a refuge of serenity within the city's rhythm.",
@@ -372,6 +394,16 @@
       "pages": "Pages",
       "faq": "FAQ"
     }
+  },
+  "chapters": {
+    "label": "Page chapters",
+    "inicio": "Home",
+    "ritual": "Ritual",
+    "experiencias": "Experiences",
+    "natureza": "Nature",
+    "presente": "Gift",
+    "unidades": "Locations",
+    "agendar": "Book"
   },
   "footer": {
     "tagline": "Carioca by Nature",
