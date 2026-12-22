@@ -152,6 +152,16 @@
     "scroll": "Desplázate para descubrir"
   },
   "home": {
+    "elements": {
+      "eyebrow": "Los elementos de Sensória",
+      "title": "Naturaleza en cada detalle",
+      "lines": {
+        "0": "Piedras volcánicas calientes, pindas de hierbas y aceites esenciales exclusivos para el toque de cada terapia.",
+        "1": "Sales terapéuticas y manzanilla en el baño de pies del Grounding Ritual, que abre toda experiencia.",
+        "2": "Velas aromáticas, té y toallas suaves para cerrar sin prisa."
+      },
+      "cta": "Conocer las experiencias"
+    },
     "ritual": {
       "eyebrow": "El ritual Sensória",
       "title": "Toda experiencia Sensória sigue el mismo ritual",
@@ -401,6 +411,7 @@
     "ritual": "Ritual",
     "experiencias": "Experiencias",
     "natureza": "Naturaleza",
+    "elementos": "Detalles",
     "presente": "Regalo",
     "unidades": "Sedes",
     "agendar": "Reservar"

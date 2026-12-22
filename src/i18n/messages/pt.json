@@ -152,6 +152,16 @@
     "scroll": "Role para descobrir"
   },
   "home": {
+    "elements": {
+      "eyebrow": "Os elementos da Sensória",
+      "title": "Natureza em cada detalhe",
+      "lines": {
+        "0": "Pedras vulcânicas aquecidas, pindas de ervas e óleos essenciais exclusivos para o toque de cada terapia.",
+        "1": "Sais terapêuticos e camomila no escalda-pés do Grounding Ritual, que abre toda experiência.",
+        "2": "Velas aromáticas, chá e toalhas macias para encerrar sem pressa."
+      },
+      "cta": "Conhecer as experiências"
+    },
     "ritual": {
       "eyebrow": "O ritual Sensória",
       "title": "Toda experiência Sensória segue o mesmo ritual",
@@ -401,6 +411,7 @@
     "ritual": "Ritual",
     "experiencias": "Experiências",
     "natureza": "Natureza",
+    "elementos": "Detalhes",
     "presente": "Presente",
     "unidades": "Unidades",
     "agendar": "Agendar"

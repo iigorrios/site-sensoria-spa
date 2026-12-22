@@ -5,7 +5,7 @@ import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/utils';
 
 /** Capítulos da home, na ordem da página. O id é o da seção; o rótulo vem de `chapters.<id>`. */
-const CHAPTERS = ['inicio', 'ritual', 'experiencias', 'natureza', 'presente', 'unidades', 'agendar'] as const;
+const CHAPTERS = ['inicio', 'ritual', 'experiencias', 'natureza', 'elementos', 'presente', 'unidades', 'agendar'] as const;
 
 /**
  * Navegação lateral por capítulos (só no computador). Mostra em que parte da home a pessoa está e leva

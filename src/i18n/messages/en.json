@@ -152,6 +152,16 @@
     "scroll": "Scroll to discover"
   },
   "home": {
+    "elements": {
+      "eyebrow": "The elements of Sensória",
+      "title": "Nature in every detail",
+      "lines": {
+        "0": "Heated volcanic stones, herbal pindas and exclusive essential oils for the touch of each therapy.",
+        "1": "Therapeutic salts and chamomile in the Grounding Ritual foot bath that opens every experience.",
+        "2": "Aromatic candles, tea and soft towels to close without hurry."
+      },
+      "cta": "Explore the experiences"
+    },
     "ritual": {
       "eyebrow": "The Sensória ritual",
       "title": "Every Sensória experience follows the same ritual",
@@ -401,6 +411,7 @@
     "ritual": "Ritual",
     "experiencias": "Experiences",
     "natureza": "Nature",
+    "elementos": "Details",
     "presente": "Gift",
     "unidades": "Locations",
     "agendar": "Book"
