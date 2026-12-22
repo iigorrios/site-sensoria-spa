@@ -10,7 +10,6 @@ import LeadDialog from '@/components/LeadDialog';
 import GiftCard from '@/components/GiftCard';
 import RitualSection from '@/components/RitualSection';
 import ChapterNav from '@/components/ChapterNav';
-import WindLeaves from '@/components/WindLeaves';
 import ElementsSection from '@/components/ElementsSection';
 import MagneticButton from '@/components/ui/MagneticButton';
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder';
@@ -51,7 +50,6 @@ export default async function HomePage({
   return (
     <>
       <ChapterNav />
-      <WindLeaves />
       <div id="inicio">
         <HeroVideo
           eyebrow={th('eyebrow')}

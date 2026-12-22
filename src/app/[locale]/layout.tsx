@@ -17,6 +17,7 @@ import GoogleTag from '@/components/GoogleTag';
 import AttributionCapture from '@/components/AttributionCapture';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import WindLeaves from '@/components/WindLeaves';
 import '../globals.css';
 
 export function generateStaticParams() {
@@ -80,6 +81,7 @@ export default async function LocaleLayout({
           <AdvisorFab />
           <SmoothScroll>
             <Header />
+            <WindLeaves />
             <main>{children}</main>
             <Footer />
           </SmoothScroll>
