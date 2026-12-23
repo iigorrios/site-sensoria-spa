@@ -18,7 +18,7 @@ const nextConfig = {
       // Imagens e vídeos da pasta public: 30 dias no navegador (sem hash no nome,
       // por isso não usamos "immutable"); depois revalida em segundo plano.
       {
-        source: '/:dir(images|videos)/:path*',
+        source: '/:dir(images|videos|fonts)/:path*',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }],
       },
     ];

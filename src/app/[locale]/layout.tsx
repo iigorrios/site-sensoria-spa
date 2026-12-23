@@ -70,6 +70,11 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={`${inter.variable} ${cormorant.variable}`}>
+      <head>
+        {/* Fontes do topo da página: baixadas já no início, sem esperar o CSS. */}
+        <link rel="preload" href="/fonts/GalanoClassicRegular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/fonnts.com-Alga-Medium.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body className="antialiased">
         <JsonLd data={organizationSchema()} />
         <NextIntlClientProvider messages={messages}>
