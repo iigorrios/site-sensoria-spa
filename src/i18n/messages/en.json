@@ -4,6 +4,7 @@
     "experiences": "Experiences",
     "terapias": "Therapies",
     "jornadas": "Journeys",
+    "estetica": "Aesthetics",
     "clubes": "Clubs",
     "units": "Locations",
     "about": "About",
@@ -126,6 +127,26 @@
       "formText": "Leave your details and our team takes care of every detail.",
       "ctaTitle": "The gift they'll remember for weeks",
       "ctaText": "Message us on WhatsApp and reserve now."
+    },
+    "estetica": {
+      "eyebrow": "Facial Aesthetics",
+      "title": "Cared-for skin, with the Sensória touch",
+      "subtitle": "Facial treatments with technique and warmth.",
+      "description": "Skin cleansing, microneedling, diamond peeling, lip revitalization and facial drainage, performed by qualified professionals in the setting and care of Sensória Spa. Available at our Ipanema location.",
+      "audienceTitle": "Made for you if you…",
+      "audience": {
+        "0": "Want a deep skin cleansing, free of blackheads and impurities",
+        "1": "Want to boost collagen and soften fine lines",
+        "2": "Want smoother, more even and luminous skin",
+        "3": "Feel your face is puffy or looks tired",
+        "4": "Want more hydrated lips with natural volume"
+      },
+      "offeringsTitle": "Our treatments",
+      "offeringsText": "Choose the right care for your skin.",
+      "formTitle": "Book your treatment",
+      "formText": "Leave your details and our Ipanema team will find the best time for you.",
+      "ctaTitle": "Your skin deserves this care",
+      "ctaText": "Talk to us on WhatsApp and book at our Ipanema location."
     }
   },
   "common": {
@@ -219,9 +240,11 @@
     "description": "Every experience includes a tasting of teas and specialty coffee, aromatherapy, music therapy, the Grounding Ritual and therapists certified to the Sensória standard.",
     "tabsJourneys": "Sensory Journeys",
     "tabsTherapies": "Body Therapies",
+    "tabsEsthetics": "Facial Aesthetics",
     "tabsAddons": "Add-ons",
     "journeysIntro": "Complete rituals to gift, celebrate and live unique moments.",
     "therapiesIntro": "Massages and therapeutic protocols to relax, revitalize and relieve tension.",
+    "estheticsIntro": "Skin cleansing, microneedling, diamond peeling and facial drainage. Available at our Ipanema location.",
     "addonsIntro": "Complement your experience.",
     "searchPlaceholder": "Search experiences (e.g. drainage, hot stones)",
     "searchClear": "Clear search",
@@ -441,6 +464,8 @@
     "terapiasDescription": "Massages and therapies to relax, release tension and restore the body. Sports therapy, relaxation and more — natural, in Rio and Niterói.",
     "jornadasTitle": "Sensory Journeys · Sensória Spa",
     "jornadasDescription": "Spa day / day spa in Rio: sensory rituals to gift, celebrate and share as a couple. A complete spa day in Rio de Janeiro and Niterói.",
+    "esteticaTitle": "Facial Aesthetics in Ipanema | Sensória Spa",
+    "esteticaDescription": "Deep skin cleansing, microneedling, diamond peeling, lip revitalization and facial drainage at Sensória Spa Ipanema.",
     "clubesTitle": "Sensória Clubs · Sensória Spa",
     "clubesDescription": "Sensória Clubs: 7 to 16 sessions of 30, 50 or 60 min with bonus sessions and PIX perks. Use them at any location in Rio and Niterói."
   }

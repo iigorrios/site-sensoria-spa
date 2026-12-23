@@ -9,6 +9,7 @@ import { formatBRL, cn } from '@/lib/utils';
 import {
   jornadas,
   terapias,
+  estetica,
   adicionais,
   venitJornadas,
   type Addon,
@@ -16,7 +17,7 @@ import {
   type Locale,
 } from '@/data/experiences';
 
-type Tab = 'journeys' | 'therapies' | 'addons';
+type Tab = 'journeys' | 'therapies' | 'esthetics' | 'addons';
 
 /** Minúsculas e sem acento, para "drenagem" achar "Drenagem" e "massagem" achar "Massagem". */
 function normalize(text: string): string {
@@ -46,7 +47,7 @@ function matches(haystack: string, query: string): boolean {
   return words.length > 0 && words.every((w) => haystack.includes(w));
 }
 
-const searchableExperiences = [...jornadas, ...venitJornadas, ...terapias].map((exp) => ({
+const searchableExperiences = [...jornadas, ...venitJornadas, ...terapias, ...estetica].map((exp) => ({
   exp,
   haystack: experienceHaystack(exp),
 }));
@@ -108,6 +109,7 @@ export default function ExperiencesExplorer() {
   const tabs: { key: Tab; label: string; intro: string }[] = [
     { key: 'journeys', label: t('tabsJourneys'), intro: t('journeysIntro') },
     { key: 'therapies', label: t('tabsTherapies'), intro: t('therapiesIntro') },
+    { key: 'esthetics', label: t('tabsEsthetics'), intro: t('estheticsIntro') },
     { key: 'addons', label: t('tabsAddons'), intro: t('addonsIntro') },
   ];
   const active = tabs.find((x) => x.key === tab)!;
@@ -212,6 +214,14 @@ export default function ExperiencesExplorer() {
                 </div>
               )}
 
+              {tab === 'esthetics' && (
+                <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+                  {estetica.map((exp, i) => (
+                    <ExperienceCard key={exp.slug} exp={exp} index={i} />
+                  ))}
+                </div>
+              )}
+
               {tab === 'addons' && (
                 <div className="grid gap-6 md:grid-cols-2">
                   {adicionais.map((a, i) => (
@@ -225,7 +235,7 @@ export default function ExperiencesExplorer() {
       )}
 
       {/* nota comum: o que toda experiência inclui */}
-      {(searching || tab !== 'addons') && (
+      {(searching || (tab !== 'addons' && tab !== 'esthetics')) && (
         <div className="mt-16 rounded-2xl bg-sensoria-fog/50 p-8 md:p-10">
           <h3 className="font-display text-2xl tracking-display text-sensoria-graphite">
             {t('alsoIncluded')}

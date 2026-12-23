@@ -12,7 +12,7 @@ export interface PriceTier {
   value?: number;
 }
 
-export type ExperienceCategory = 'jornada' | 'terapia';
+export type ExperienceCategory = 'jornada' | 'terapia' | 'estetica';
 
 export interface Experience {
   slug: string;
@@ -758,11 +758,203 @@ export const venitJornadas: Experience[] = [
   },
 ];
 
+/* ------------------------------------------------------------------ */
+/* ESTÉTICA FACIAL (só na unidade Ipanema)                             */
+/* Textos a partir dos protocolos do Manual de Serviços (Notion).      */
+/* ------------------------------------------------------------------ */
+
+const IPANEMA: LocalizedText = { pt: 'Exclusivo Ipanema', en: 'Ipanema only', es: 'Exclusivo Ipanema' };
+
+export const estetica: Experience[] = [
+  {
+    slug: 'spa-purificacao-facial',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-purificacao-facial.jpg',
+    name: { pt: 'Spa Purificação Facial', en: 'Purifying Facial Spa', es: 'Spa Purificación Facial' },
+    subtitle: { pt: 'Limpeza de pele profunda.', en: 'Deep skin cleansing.', es: 'Limpieza de piel profunda.' },
+    description: {
+      pt: 'Uma limpeza de pele profunda para rosto, pescoço e colo. Depois da higienização e da esfoliação (ou peeling de diamante), o vapor de ozônio prepara a pele enquanto você recebe reflexologia nas mãos e nos pés. Seguem a extração cuidadosa de cravos e impurezas, a alta frequência, uma máscara escolhida para o seu tipo de pele e a finalização com sérum e protetor solar.',
+      en: 'A deep skin cleansing for the face, neck and décolletage. After cleansing and exfoliation (or diamond peeling), ozone steam prepares the skin while you receive hand and foot reflexology. Then comes careful extraction of blackheads and impurities, high frequency, a mask chosen for your skin type, and a finish with serum and sunscreen.',
+      es: 'Una limpieza de piel profunda para rostro, cuello y escote. Tras la higienización y la exfoliación (o peeling de diamante), el vapor de ozono prepara la piel mientras recibes reflexología en manos y pies. Siguen la extracción cuidadosa de puntos negros e impurezas, la alta frecuencia, una mascarilla elegida para tu tipo de piel y el final con sérum y protector solar.',
+    },
+    includes: {
+      pt: ['Análise da pele com lupa', 'Higienização e esfoliação ou peeling de diamante', 'Vapor de ozônio', 'Reflexologia nas mãos e nos pés', 'Extração de cravos e impurezas', 'Alta frequência', 'Máscara conforme o tipo de pele', 'Sérum e protetor solar'],
+      en: ['Skin analysis with a magnifier', 'Cleansing and exfoliation or diamond peeling', 'Ozone steam', 'Hand and foot reflexology', 'Extraction of blackheads and impurities', 'High frequency', 'Mask for your skin type', 'Serum and sunscreen'],
+      es: ['Análisis de la piel con lupa', 'Higienización y exfoliación o peeling de diamante', 'Vapor de ozono', 'Reflexología en manos y pies', 'Extracción de puntos negros e impurezas', 'Alta frecuencia', 'Mascarilla según el tipo de piel', 'Sérum y protector solar'],
+    },
+    benefits: {
+      pt: ['Remove cravos e impurezas', 'Desobstrui os poros', 'Melhora a textura da pele', 'Revitaliza rosto, pescoço e colo'],
+      en: ['Removes blackheads and impurities', 'Unclogs pores', 'Improves skin texture', 'Revitalizes face, neck and décolletage'],
+      es: ['Elimina puntos negros e impurezas', 'Desobstruye los poros', 'Mejora la textura de la piel', 'Revitaliza rostro, cuello y escote'],
+    },
+    prices: [{ duration: '90 min', individual: 398 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'spa-renovacao-facial',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-renovacao-facial.jpg',
+    name: { pt: 'Spa Renovação Facial', en: 'Renewal Facial Spa', es: 'Spa Renovación Facial' },
+    subtitle: { pt: 'Microagulhamento para estimular colágeno.', en: 'Microneedling to boost collagen.', es: 'Microagujas para estimular el colágeno.' },
+    description: {
+      pt: 'Um protocolo de microagulhamento facial para rejuvenescer, clarear e uniformizar a pele do rosto, pescoço e colo. Com anestésico tópico, dermaroller e dermapen, a pele é estimulada a se renovar e a produzir colágeno, recebendo ativos com fatores de crescimento e ácido hialurônico a cada etapa.',
+      en: 'A facial microneedling protocol to rejuvenate, brighten and even out the skin of the face, neck and décolletage. With topical anesthetic, dermaroller and dermapen, the skin is stimulated to renew itself and produce collagen, receiving actives with growth factors and hyaluronic acid at every step.',
+      es: 'Un protocolo de microagujas facial para rejuvenecer, aclarar y uniformizar la piel del rostro, cuello y escote. Con anestésico tópico, dermaroller y dermapen, la piel se estimula a renovarse y producir colágeno, recibiendo activos con factores de crecimiento y ácido hialurónico en cada etapa.',
+    },
+    includes: {
+      pt: ['Avaliação da pele', 'Higienização e anestésico tópico', 'Microagulhamento com dermaroller e dermapen', 'Ativos com fatores de crescimento e ácido hialurônico', 'Orientações de cuidados pós-sessão'],
+      en: ['Skin assessment', 'Cleansing and topical anesthetic', 'Microneedling with dermaroller and dermapen', 'Actives with growth factors and hyaluronic acid', 'Aftercare guidance'],
+      es: ['Evaluación de la piel', 'Higienización y anestésico tópico', 'Microagujas con dermaroller y dermapen', 'Activos con factores de crecimiento y ácido hialurónico', 'Orientaciones de cuidados posteriores'],
+    },
+    benefits: {
+      pt: ['Estimula a produção de colágeno', 'Rejuvenesce e uniformiza o tom', 'Clareia manchas', 'Suaviza linhas finas'],
+      en: ['Boosts collagen production', 'Rejuvenates and evens skin tone', 'Brightens dark spots', 'Softens fine lines'],
+      es: ['Estimula la producción de colágeno', 'Rejuvenece y uniformiza el tono', 'Aclara manchas', 'Suaviza líneas finas'],
+    },
+    prices: [{ duration: '60 min', individual: 498 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'spa-detox-facial',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-detox-facial.jpg',
+    name: { pt: 'Spa Detox Facial', en: 'Detox Facial Spa', es: 'Spa Detox Facial' },
+    subtitle: { pt: 'Limpeza, drenagem e argila verde.', en: 'Cleansing, drainage and green clay.', es: 'Limpieza, drenaje y arcilla verde.' },
+    description: {
+      pt: 'Uma limpeza com foco em desintoxicar e equilibrar a pele. Depois da esfoliação, o vapor de ozônio abre os poros enquanto você recebe reflexologia nas mãos e nos pés. A drenagem linfática facial ativa a circulação e a máscara de argila verde com óleo essencial de lavanda purifica e acalma. Finalização com sérum e protetor solar.',
+      en: 'A cleansing focused on detoxifying and balancing the skin. After exfoliation, ozone steam opens the pores while you receive hand and foot reflexology. Facial lymphatic drainage activates circulation, and a green clay mask with lavender essential oil purifies and soothes. Finished with serum and sunscreen.',
+      es: 'Una limpieza enfocada en desintoxicar y equilibrar la piel. Tras la exfoliación, el vapor de ozono abre los poros mientras recibes reflexología en manos y pies. El drenaje linfático facial activa la circulación y la mascarilla de arcilla verde con aceite esencial de lavanda purifica y calma. Final con sérum y protector solar.',
+    },
+    includes: {
+      pt: ['Análise da pele com lupa', 'Higienização e esfoliação', 'Vapor de ozônio', 'Reflexologia nas mãos e nos pés', 'Drenagem linfática facial', 'Máscara de argila verde com lavanda', 'Sérum e protetor solar'],
+      en: ['Skin analysis with a magnifier', 'Cleansing and exfoliation', 'Ozone steam', 'Hand and foot reflexology', 'Facial lymphatic drainage', 'Green clay mask with lavender', 'Serum and sunscreen'],
+      es: ['Análisis de la piel con lupa', 'Higienización y exfoliación', 'Vapor de ozono', 'Reflexología en manos y pies', 'Drenaje linfático facial', 'Mascarilla de arcilla verde con lavanda', 'Sérum y protector solar'],
+    },
+    benefits: {
+      pt: ['Desintoxica e equilibra a pele', 'Ativa a circulação', 'Estimula a renovação celular', 'Acalma e relaxa'],
+      en: ['Detoxifies and balances the skin', 'Activates circulation', 'Stimulates cell renewal', 'Soothes and relaxes'],
+      es: ['Desintoxica y equilibra la piel', 'Activa la circulación', 'Estimula la renovación celular', 'Calma y relaja'],
+    },
+    prices: [{ duration: '60 min', individual: 298 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'spa-diamond-face',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-diamond-face.jpg',
+    name: { pt: 'Spa Diamond Face', en: 'Diamond Face Spa', es: 'Spa Diamond Face' },
+    subtitle: { pt: 'Peeling de diamante e alta frequência.', en: 'Diamond peeling and high frequency.', es: 'Peeling de diamante y alta frecuencia.' },
+    description: {
+      pt: 'Um tratamento para afinar e refinar a textura da pele. O peeling de diamante faz uma esfoliação suave que estimula a renovação celular e prepara a pele para absorver melhor os ativos. Em seguida vêm a alta frequência, uma máscara escolhida para o seu tipo de pele e reflexologia nas mãos e nos pés. Finalização com sérum e protetor solar.',
+      en: 'A treatment to refine skin texture. Diamond peeling gently exfoliates, stimulating cell renewal and preparing the skin to better absorb actives. Then come high frequency, a mask chosen for your skin type and hand and foot reflexology. Finished with serum and sunscreen.',
+      es: 'Un tratamiento para afinar y refinar la textura de la piel. El peeling de diamante hace una exfoliación suave que estimula la renovación celular y prepara la piel para absorber mejor los activos. Luego vienen la alta frecuencia, una mascarilla elegida para tu tipo de piel y reflexología en manos y pies. Final con sérum y protector solar.',
+    },
+    includes: {
+      pt: ['Análise da pele com lupa', 'Higienização', 'Peeling de diamante', 'Alta frequência', 'Máscara conforme o tipo de pele', 'Reflexologia nas mãos e nos pés', 'Sérum e protetor solar'],
+      en: ['Skin analysis with a magnifier', 'Cleansing', 'Diamond peeling', 'High frequency', 'Mask for your skin type', 'Hand and foot reflexology', 'Serum and sunscreen'],
+      es: ['Análisis de la piel con lupa', 'Higienización', 'Peeling de diamante', 'Alta frecuencia', 'Mascarilla según el tipo de piel', 'Reflexología en manos y pies', 'Sérum y protector solar'],
+    },
+    benefits: {
+      pt: ['Refina a textura da pele', 'Estimula a renovação celular', 'Melhora a absorção de ativos', 'Pele mais lisa e luminosa'],
+      en: ['Refines skin texture', 'Stimulates cell renewal', 'Improves absorption of actives', 'Smoother, brighter skin'],
+      es: ['Refina la textura de la piel', 'Estimula la renovación celular', 'Mejora la absorción de activos', 'Piel más lisa y luminosa'],
+    },
+    prices: [{ duration: '60 min', individual: 398 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'ritual-hydra-glow',
+    category: 'estetica',
+    image: '/images/experiences/estetica/ritual-hydra-glow.jpg',
+    name: { pt: 'Ritual Hydra Glow', en: 'Hydra Glow Ritual', es: 'Ritual Hydra Glow' },
+    subtitle: { pt: 'Hidratação profunda e pele iluminada.', en: 'Deep hydration and glowing skin.', es: 'Hidratación profunda y piel iluminada.' },
+    description: {
+      pt: 'Um ritual facial de hidratação intensa para devolver à pele o viço e o brilho saudável. Higienização, ativos hidratantes e uma massagem facial suave deixam a pele macia, luminosa e com aspecto descansado.',
+      en: 'An intensely hydrating facial ritual that restores the skin’s radiance and healthy glow. Cleansing, hydrating actives and a gentle facial massage leave the skin soft, luminous and rested.',
+      es: 'Un ritual facial de hidratación intensa que devuelve a la piel la vitalidad y el brillo saludable. Higienización, activos hidratantes y un suave masaje facial dejan la piel suave, luminosa y con aspecto descansado.',
+    },
+    benefits: {
+      pt: ['Hidratação profunda', 'Efeito glow', 'Pele macia e viçosa', 'Aspecto descansado'],
+      en: ['Deep hydration', 'Glow effect', 'Soft, supple skin', 'Rested look'],
+      es: ['Hidratación profunda', 'Efecto glow', 'Piel suave y vital', 'Aspecto descansado'],
+    },
+    prices: [{ duration: '60 min', individual: 398 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'sensoria-renewal-lip',
+    category: 'estetica',
+    image: '/images/experiences/estetica/sensoria-renewal-lip.jpg',
+    name: { pt: 'Sensória Renewal Lip', en: 'Sensória Renewal Lip', es: 'Sensória Renewal Lip' },
+    subtitle: { pt: 'Revitalização e volume natural para os lábios.', en: 'Revitalization and natural volume for the lips.', es: 'Revitalización y volumen natural para los labios.' },
+    description: {
+      pt: 'Um tratamento de microagulhamento labial com ácido hialurônico e fatores de crescimento, finalizado com hidratante pigmentado. Os lábios ficam mais macios, hidratados, com a cor natural realçada e efeito glow. Os efeitos duram em média até 90 dias, e o ideal são pelo menos 3 sessões.',
+      en: 'A lip microneedling treatment with hyaluronic acid and growth factors, finished with a tinted balm. Lips become softer and more hydrated, with enhanced natural color and a glow effect. Results last on average up to 90 days, and at least 3 sessions are recommended.',
+      es: 'Un tratamiento de microagujas labial con ácido hialurónico y factores de crecimiento, finalizado con hidratante pigmentado. Los labios quedan más suaves e hidratados, con el color natural realzado y efecto glow. Los efectos duran en promedio hasta 90 días, y lo ideal son al menos 3 sesiones.',
+    },
+    includes: {
+      pt: ['Avaliação dos lábios', 'Higienização e anestésico tópico', 'Microagulhamento labial com dermapen', 'Ácido hialurônico ou fatores de crescimento', 'Hidratante labial pigmentado', 'Orientações de cuidados pós-sessão'],
+      en: ['Lip assessment', 'Cleansing and topical anesthetic', 'Lip microneedling with dermapen', 'Hyaluronic acid or growth factors', 'Tinted lip balm', 'Aftercare guidance'],
+      es: ['Evaluación de los labios', 'Higienización y anestésico tópico', 'Microagujas labial con dermapen', 'Ácido hialurónico o factores de crecimiento', 'Hidratante labial pigmentado', 'Orientaciones de cuidados posteriores'],
+    },
+    benefits: {
+      pt: ['Lábios macios e hidratados', 'Cor natural realçada', 'Estímulo de colágeno e elastina', 'Volume natural e efeito glow'],
+      en: ['Soft, hydrated lips', 'Enhanced natural color', 'Collagen and elastin stimulation', 'Natural volume and glow'],
+      es: ['Labios suaves e hidratados', 'Color natural realzado', 'Estímulo de colágeno y elastina', 'Volumen natural y efecto glow'],
+    },
+    prices: [{ duration: '60 min', individual: 498 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'spa-purificacao-costas',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-purificacao-costas.jpg',
+    name: { pt: 'Spa Purificação Costas', en: 'Purifying Back Spa', es: 'Spa Purificación Espalda' },
+    subtitle: { pt: 'Limpeza de pele profunda nas costas.', en: 'Deep cleansing for the back.', es: 'Limpieza de piel profunda en la espalda.' },
+    description: {
+      pt: 'A limpeza de pele profunda do nosso Spa Purificação, feita nas costas. Higienização, esfoliação, vapor de ozônio, extração de cravos e impurezas, alta frequência e máscara escolhida para o seu tipo de pele deixam a região limpa, desobstruída e renovada.',
+      en: 'The deep skin cleansing of our Purifying Spa, done on the back. Cleansing, exfoliation, ozone steam, extraction of blackheads and impurities, high frequency and a mask chosen for your skin type leave the area clean, unclogged and renewed.',
+      es: 'La limpieza de piel profunda de nuestro Spa Purificación, realizada en la espalda. Higienización, exfoliación, vapor de ozono, extracción de puntos negros e impurezas, alta frecuencia y una mascarilla elegida para tu tipo de piel dejan la zona limpia, desobstruida y renovada.',
+    },
+    includes: {
+      pt: ['Análise da pele com lupa', 'Higienização e esfoliação', 'Vapor de ozônio', 'Extração de cravos e impurezas', 'Alta frequência', 'Máscara conforme o tipo de pele', 'Finalização com sérum'],
+      en: ['Skin analysis with a magnifier', 'Cleansing and exfoliation', 'Ozone steam', 'Extraction of blackheads and impurities', 'High frequency', 'Mask for your skin type', 'Serum finish'],
+      es: ['Análisis de la piel con lupa', 'Higienización y exfoliación', 'Vapor de ozono', 'Extracción de puntos negros e impurezas', 'Alta frecuencia', 'Mascarilla según el tipo de piel', 'Final con sérum'],
+    },
+    benefits: {
+      pt: ['Remove cravos e acne', 'Desobstrui os poros', 'Melhora a textura da pele', 'Pele das costas renovada'],
+      en: ['Removes blackheads and acne', 'Unclogs pores', 'Improves skin texture', 'Renewed back skin'],
+      es: ['Elimina puntos negros y acné', 'Desobstruye los poros', 'Mejora la textura de la piel', 'Piel de la espalda renovada'],
+    },
+    prices: [{ duration: '90 min', individual: 498 }],
+    exclusive: IPANEMA,
+  },
+  {
+    slug: 'spa-flow-facial',
+    category: 'estetica',
+    image: '/images/experiences/estetica/spa-flow-facial.jpg',
+    name: { pt: 'Spa Flow Facial', en: 'Flow Facial Spa', es: 'Spa Flow Facial' },
+    subtitle: { pt: 'Drenagem linfática e massagem facial.', en: 'Lymphatic drainage and facial massage.', es: 'Drenaje linfático y masaje facial.' },
+    description: {
+      pt: 'Uma experiência de drenagem linfática e massagem facial integrada. Com movimentos suaves, rítmicos e precisos no rosto, pescoço e colo, estimula o sistema linfático, melhora a oxigenação dos tecidos e tira o aspecto de cansaço. Termina com uma massagem craniana para relaxar profundamente. Também ajuda no preparo e na recuperação de procedimentos estéticos faciais.',
+      en: 'An integrated facial lymphatic drainage and massage experience. With gentle, rhythmic and precise movements on the face, neck and décolletage, it stimulates the lymphatic system, improves tissue oxygenation and erases the tired look. It ends with a scalp massage for deep relaxation. It also helps before and after facial aesthetic procedures.',
+      es: 'Una experiencia de drenaje linfático y masaje facial integrado. Con movimientos suaves, rítmicos y precisos en rostro, cuello y escote, estimula el sistema linfático, mejora la oxigenación de los tejidos y quita el aspecto de cansancio. Termina con un masaje craneal para relajarte profundamente. También ayuda en la preparación y recuperación de procedimientos estéticos faciales.',
+    },
+    benefits: {
+      pt: ['Reduz inchaço, bolsas e olheiras', 'Ativa a circulação linfática', 'Relaxa a musculatura do rosto', 'Tira o aspecto de cansaço'],
+      en: ['Reduces puffiness, bags and dark circles', 'Activates lymphatic circulation', 'Relaxes facial muscles', 'Erases the tired look'],
+      es: ['Reduce hinchazón, bolsas y ojeras', 'Activa la circulación linfática', 'Relaja la musculatura del rostro', 'Quita el aspecto de cansancio'],
+    },
+    prices: [{ duration: '60 min', individual: 298 }],
+    exclusive: IPANEMA,
+  },
+];
+
 /* ------------------------------------------------------------------ */
 /* Helpers                                                             */
 /* ------------------------------------------------------------------ */
 
-export const allExperiences: Experience[] = [...jornadas, ...venitJornadas, ...terapias];
+export const allExperiences: Experience[] = [...jornadas, ...venitJornadas, ...terapias, ...estetica];
 
 export function getExperienceBySlug(slug: string): Experience | undefined {
   return allExperiences.find((e) => e.slug === slug);

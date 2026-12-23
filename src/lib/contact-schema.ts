@@ -9,7 +9,7 @@ export const contactSchema = z.object({
   telefone: optStr(40),
   unidade: optStr(80),
   experiencia: optStr(120),
-  categoria: optStr(20), // 'terapia' | 'jornada' | ''
+  categoria: optStr(20), // 'terapia' | 'jornada' | 'estetica' | ''
   mensagem: optStr(2000), // opcional (LPs não exigem)
 
   // Atribuição / campanha

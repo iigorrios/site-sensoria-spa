@@ -12,6 +12,7 @@ import { cn } from '@/lib/utils';
 const navItems = [
   { href: '/terapias', key: 'terapias' },
   { href: '/jornadas', key: 'jornadas' },
+  { href: '/estetica-facial', key: 'estetica' },
   { href: '/clubes', key: 'clubes' },
   { href: '/unidades', key: 'units' },
   { href: '/sobre', key: 'about' },

@@ -51,10 +51,12 @@ export default async function ExperienceDetailPage({
   const list = exp.includes?.[l] ?? exp.benefits?.[l] ?? [];
   const listTitle = exp.includes ? tc('includes') : t('benefits');
 
-  const catPath = exp.category === 'jornada' ? 'jornadas' : 'terapias';
+  const catPath = exp.category === 'jornada' ? 'jornadas' : exp.category === 'estetica' ? 'estetica-facial' : 'terapias';
+  const catName =
+    exp.category === 'jornada' ? tn('jornadas') : exp.category === 'estetica' ? tn('estetica') : tn('terapias');
   const breadcrumb = breadcrumbSchema([
     { name: tn('home'), url: `${SITE_URL}/${l}` },
-    { name: exp.category === 'jornada' ? tn('jornadas') : tn('terapias'), url: `${SITE_URL}/${l}/${catPath}` },
+    { name: catName, url: `${SITE_URL}/${l}/${catPath}` },
     { name: exp.name[l], url: `${SITE_URL}/${l}/experiencias/${exp.slug}` },
   ]);
 
@@ -67,7 +69,11 @@ export default async function ExperienceDetailPage({
         <div className="absolute inset-0 bg-gradient-to-t from-sensoria-graphite/70 via-sensoria-graphite/10 to-transparent" />
         <div className="container-editorial absolute inset-x-0 bottom-0 pb-10">
           <span className="font-sans text-xs uppercase tracking-wide3 text-sensoria-cream">
-            {exp.category === 'jornada' ? t('tabsJourneys') : t('tabsTherapies')}
+            {exp.category === 'jornada'
+              ? t('tabsJourneys')
+              : exp.category === 'estetica'
+                ? t('tabsEsthetics')
+                : t('tabsTherapies')}
           </span>
           <h1 className="mt-2 font-display text-4xl tracking-display text-sensoria-white md:text-6xl">
             {exp.name[l]}
@@ -164,6 +170,7 @@ export default async function ExperienceDetailPage({
                 label={tc('bookWhatsapp')}
                 context={exp.category}
                 defaultExperience={exp.name[l]}
+                defaultUnit={exp.category === 'estetica' ? 'Ipanema' : undefined}
                 source="experiencia-detalhe"
                 variant="green"
                 className="w-full justify-center"
