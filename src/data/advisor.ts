@@ -76,6 +76,16 @@ export const experienceGoals: Record<string, Goal[]> = {
   libelula: ['pele', 'energia'],
   orla: ['relaxar', 'pele'],
   equilibrio: ['mente', 'energia'],
+
+  // --- Estética Facial (só Ipanema) ---
+  'spa-purificacao-facial': ['pele'],
+  'spa-renovacao-facial': ['pele'],
+  'spa-detox-facial': ['pele'],
+  'spa-diamond-face': ['pele'],
+  'ritual-hydra-glow': ['pele'],
+  'sensoria-renewal-lip': ['pele'],
+  'spa-purificacao-costas': ['pele'],
+  'spa-flow-facial': ['pele', 'relaxar'],
 };
 
 /** Ordem das opções em cada pergunta. Os textos vivem no i18n (namespace `advisor`). */

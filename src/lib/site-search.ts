@@ -2,6 +2,7 @@ import {
   adicionais,
   jornadas,
   terapias,
+  estetica,
   venitJornadas,
   type Experience,
   type Locale,
@@ -49,6 +50,11 @@ const PAGES: { href: string; title: Record<Locale, string>; keywords: Record<Loc
     href: '/terapias',
     title: { pt: 'Terapias Corporais', en: 'Body Therapies', es: 'Terapias Corporales' },
     keywords: { pt: 'terapia massagem relaxante', en: 'therapy massage relaxing', es: 'terapia masaje relajante' },
+  },
+  {
+    href: '/estetica-facial',
+    title: { pt: 'Estética Facial', en: 'Facial Aesthetics', es: 'Estética Facial' },
+    keywords: { pt: 'estética facial limpeza de pele microagulhamento peeling lábios ipanema', en: 'facial aesthetics skin cleansing microneedling peeling lips ipanema', es: 'estética facial limpieza de piel microagujas peeling labios ipanema' },
   },
   {
     href: '/clubes',
@@ -99,7 +105,7 @@ function experienceEntry(exp: Experience, locale: Locale): SearchEntry {
  */
 export function buildSearchIndex(locale: Locale, faqItems: { q: string; a: string }[]): SearchEntry[] {
   return [
-    ...[...jornadas, ...venitJornadas, ...terapias].map((exp) => experienceEntry(exp, locale)),
+    ...[...jornadas, ...venitJornadas, ...terapias, ...estetica].map((exp) => experienceEntry(exp, locale)),
     ...adicionais.map<SearchEntry>((a) => ({
       group: 'addons',
       title: a.name[locale],

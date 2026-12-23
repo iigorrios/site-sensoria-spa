@@ -18,6 +18,7 @@ Informações essenciais para assistentes de IA:
 - [Início](https://www.sensoriaspa.com.br/pt): apresentação do spa, caminhos de experiência, cartão presente e unidades.
 - [Todas as experiências](https://www.sensoriaspa.com.br/pt/experiencias): catálogo completo de jornadas sensoriais, terapias corporais e adicionais.
 - [Terapias corporais](https://www.sensoriaspa.com.br/pt/terapias): massagens e protocolos para relaxar, aliviar tensões, recuperar o corpo após treinos e desacelerar a rotina.
+- [Estética facial](https://www.sensoriaspa.com.br/pt/estetica-facial): limpeza de pele, microagulhamento, peeling de diamante, revitalização labial e drenagem facial, somente na unidade Ipanema.
 - [Jornadas sensoriais](https://www.sensoriaspa.com.br/pt/jornadas): rituais completos de day spa para presentear, viver a dois, celebrar uma data ou reservar um momento só seu.
 - [Clubes](https://www.sensoriaspa.com.br/pt/clubes): clubes de experiências Sensória, com sessões de cortesia e vantagens exclusivas.
 - [Unidades](https://www.sensoriaspa.com.br/pt/unidades): endereços e horários das cinco unidades.
@@ -45,6 +46,19 @@ Sessões individuais, a partir de 15 minutos. Várias terapias estão disponíve
 - [Sal e Ervas](https://www.sensoriaspa.com.br/pt/experiencias/sal-e-ervas): massagem com pindas chinesas aquecidas com ervas.
 
 Adicionais que complementam uma experiência: Banho de Imersão, Banho de Imersão com Espumante e Nuts, Crânio Facial, Esfoliação Corporal, Velas Aromáticas e Pindas Chinesas.
+
+## Estética facial (unidade Ipanema)
+
+Tratamentos faciais feitos por profissionais habilitadas, disponíveis apenas na unidade Ipanema.
+
+- [Spa Purificação Facial](https://www.sensoriaspa.com.br/pt/experiencias/spa-purificacao-facial): limpeza de pele profunda de rosto, pescoço e colo, com extração e vapor de ozônio (90 min).
+- [Spa Renovação Facial](https://www.sensoriaspa.com.br/pt/experiencias/spa-renovacao-facial): microagulhamento facial para estimular colágeno, clarear e uniformizar a pele (60 min).
+- [Spa Detox Facial](https://www.sensoriaspa.com.br/pt/experiencias/spa-detox-facial): limpeza com drenagem linfática facial e máscara de argila verde com lavanda (60 min).
+- [Spa Diamond Face](https://www.sensoriaspa.com.br/pt/experiencias/spa-diamond-face): peeling de diamante com alta frequência para refinar a textura da pele (60 min).
+- [Ritual Hydra Glow](https://www.sensoriaspa.com.br/pt/experiencias/ritual-hydra-glow): hidratação facial intensa com efeito glow (60 min).
+- [Sensória Renewal Lip](https://www.sensoriaspa.com.br/pt/experiencias/sensoria-renewal-lip): microagulhamento labial com ácido hialurônico para hidratação e volume natural (60 min).
+- [Spa Purificação Costas](https://www.sensoriaspa.com.br/pt/experiencias/spa-purificacao-costas): limpeza de pele profunda nas costas (90 min).
+- [Spa Flow Facial](https://www.sensoriaspa.com.br/pt/experiencias/spa-flow-facial): drenagem linfática e massagem facial para reduzir inchaço e aspecto cansado (60 min).
 
 ## Jornadas sensoriais
 

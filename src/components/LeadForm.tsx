@@ -8,14 +8,14 @@ import { Check, AlertCircle } from 'lucide-react';
 import { contactSchema, type ContactInput } from '@/lib/contact-schema';
 import { useLeadSubmit } from '@/lib/useLeadSubmit';
 import { units } from '@/data/units';
-import { jornadas, terapias, allExperiences } from '@/data/experiences';
+import { jornadas, terapias, estetica, allExperiences } from '@/data/experiences';
 import { whatsappLink, whatsappMessages } from '@/lib/whatsapp';
 import { cn } from '@/lib/utils';
 import type { Locale } from '@/data/experiences';
 
 interface LeadFormProps {
   /** Categoria da LP (pré-preenche a origem do lead e a lista de experiências). */
-  context?: 'terapia' | 'jornada';
+  context?: 'terapia' | 'jornada' | 'estetica';
   /** Identificador de origem: 'home' | 'lp-terapias' | 'lp-jornadas' ... */
   source: string;
   /** Tema claro para usar sobre fundo escuro. */
@@ -50,7 +50,13 @@ export default function LeadForm({
   // categoria — `jornadas` não inclui as jornadas Venit, e sem isso o
   // defaultExperience não casaria com nenhuma <option> e se perderia.
   const base =
-    context === 'terapia' ? terapias : context === 'jornada' ? jornadas : allExperiences;
+    context === 'terapia'
+      ? terapias
+      : context === 'jornada'
+        ? jornadas
+        : context === 'estetica'
+          ? estetica
+          : allExperiences;
   const options =
     defaultExperience && !base.some((e) => e.name[locale] === defaultExperience)
       ? [...base, ...allExperiences.filter((e) => e.name[locale] === defaultExperience)]

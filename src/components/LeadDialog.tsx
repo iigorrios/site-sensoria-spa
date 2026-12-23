@@ -14,7 +14,7 @@ interface LeadDialogProps {
   size?: 'md' | 'lg';
   className?: string;
   /** Passados ao formulário. */
-  context?: 'terapia' | 'jornada';
+  context?: 'terapia' | 'jornada' | 'estetica';
   source: string;
   defaultExperience?: string;
   defaultUnit?: string;

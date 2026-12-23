@@ -55,8 +55,9 @@ export const whatsappMessages = {
       en: "I'm interested in",
       es: 'Me interesa',
     };
-    const categoryName: Record<'terapia' | 'jornada', Record<string, string>> = {
+    const categoryName: Record<'terapia' | 'jornada' | 'estetica', Record<string, string>> = {
       terapia: { pt: 'uma Terapia Corporal', en: 'a Body Therapy', es: 'una Terapia Corporal' },
+      estetica: { pt: 'um tratamento de Estética Facial', en: 'a Facial Aesthetics treatment', es: 'un tratamiento de Estética Facial' },
       jornada: { pt: 'uma Jornada Sensorial', en: 'a Sensory Journey', es: 'una Jornada Sensorial' },
     };
     const unitLabel: Record<string, string> = {
@@ -71,7 +72,7 @@ export const whatsappMessages = {
 
     const interest = data.experiencia
       ? `"${data.experiencia}"`
-      : data.categoria === 'terapia' || data.categoria === 'jornada'
+      : data.categoria === 'terapia' || data.categoria === 'jornada' || data.categoria === 'estetica'
         ? lc(categoryName[data.categoria])
         : '';
     if (interest) lines.push(`${lc(interestLabel)} ${interest}.`);
@@ -79,8 +80,13 @@ export const whatsappMessages = {
 
     return lines.join('\n');
   },
-  category: (category: 'terapia' | 'jornada', locale: string) => {
-    const map: Record<'terapia' | 'jornada', Record<string, string>> = {
+  category: (category: 'terapia' | 'jornada' | 'estetica', locale: string) => {
+    const map: Record<'terapia' | 'jornada' | 'estetica', Record<string, string>> = {
+      estetica: {
+        pt: 'Olá! Gostaria de agendar um tratamento de Estética Facial na unidade Ipanema do Sensória Spa.',
+        en: 'Hello! I would like to book a Facial Aesthetics treatment at the Sensória Spa Ipanema location.',
+        es: '¡Hola! Me gustaría reservar un tratamiento de Estética Facial en la sede Ipanema de Sensória Spa.',
+      },
       terapia: {
         pt: 'Olá! Gostaria de agendar uma Terapia Corporal no Sensória Spa.',
         en: 'Hello! I would like to book a Body Therapy at Sensória Spa.',

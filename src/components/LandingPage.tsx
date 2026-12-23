@@ -14,9 +14,9 @@ import type { Experience } from '@/data/experiences';
 
 interface LandingPageProps {
   /** Chave do namespace de mensagens em `lp`. */
-  ns: 'terapias' | 'jornadas';
+  ns: 'terapias' | 'jornadas' | 'estetica';
   /** Categoria usada no lead + mensagem do WhatsApp. */
-  category: 'terapia' | 'jornada';
+  category: 'terapia' | 'jornada' | 'estetica';
   /** Identificador de origem do lead. */
   source: string;
   /** Experiências da categoria a exibir nos cards. */
@@ -25,6 +25,10 @@ interface LandingPageProps {
   heroImage: string;
   /** Seção extra opcional, renderizada após as ofertas (ex.: Hotel Venit). */
   extraSection?: React.ReactNode;
+  /** Unidade pré-selecionada no formulário (ex.: estética só em Ipanema). */
+  defaultUnit?: string;
+  /** Mostra "Toda experiência inclui" e os adicionais (não se aplicam à estética). */
+  showExtras?: boolean;
 }
 
 export default async function LandingPage({
@@ -34,6 +38,8 @@ export default async function LandingPage({
   experiences,
   heroImage,
   extraSection,
+  defaultUnit,
+  showExtras = true,
 }: LandingPageProps) {
   const t = await getTranslations(`lp.${ns}`);
   const te = await getTranslations('experiences');
@@ -91,6 +97,7 @@ export default async function LandingPage({
                 label={tc('bookWhatsapp')}
                 context={category}
                 source={source}
+                defaultUnit={defaultUnit}
                 variant="outlineLight"
               />
             </Reveal>
@@ -137,6 +144,8 @@ export default async function LandingPage({
       {/* Seção extra (ex.: Jornadas exclusivas do Hotel Venit) */}
       {extraSection}
 
+      {showExtras && (
+        <>
       {/* Toda experiência inclui */}
       <section className="bg-sensoria-green py-24 text-sensoria-white md:py-32">
         <div className="container-editorial">
@@ -158,13 +167,15 @@ export default async function LandingPage({
 
       {/* Adicionais (complementos) */}
       <AddonsSection />
+        </>
+      )}
 
       {/* Formulário */}
       <section id="agendar" className="scroll-mt-24 bg-sensoria-white py-24 md:py-32">
         <div className="container-editorial grid gap-12 md:grid-cols-2 md:items-start">
           <SectionHeading eyebrow={t('eyebrow')} title={t('formTitle')} description={t('formText')} />
           <Reveal index={1} className="rounded-2xl border border-sensoria-fog bg-sensoria-white p-6 shadow-sm md:p-8">
-            <LeadForm context={category} source={source} />
+            <LeadForm context={category} source={source} defaultUnit={defaultUnit} />
           </Reveal>
         </div>
       </section>
@@ -183,7 +194,7 @@ export default async function LandingPage({
             <p className="mt-5 max-w-md text-base text-sensoria-graphite/70 md:text-lg">{t('ctaText')}</p>
           </Reveal>
           <Reveal index={2} className="mt-10">
-            <LeadDialog label={tc('bookWhatsapp')} context={category} source={source} size="lg" variant="green" />
+            <LeadDialog label={tc('bookWhatsapp')} context={category} source={source} defaultUnit={defaultUnit} size="lg" variant="green" />
           </Reveal>
         </div>
       </section>
